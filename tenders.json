@@ -1,44 +1,6 @@
 {
- "generated": "2026-11-27T16:22:31.624865+00:00",
+ "generated": "2026-11-28T15:15:48.179741+00:00",
  "tenders": [
-  {
-   "id": "CF-7f9a030d-c41d-4f56-8806-67c681600b21",
-   "source": "Contracts Finder",
-   "title": "CA18585 -  ITT Repair and replacement works to whole site drainage system",
-   "buyer": "Diocese of Norwich Education and Academies Trust",
-   "description": "?The Diocese of Norwich Education Services Company (DoNESC) is carrying out a procurement exercise on the behalf of Diss Church of England Junior Academy to procure repair and replacement works to whole site drainage system.  \r\n\r\nTo access this competition: \r\n\r\nRegistered:\r\nLogin to https://suppliers.multiquote.com and view the opportunity CA18585.\r\n\r\nNot registered:\r\nVisit https://suppliers.multiquote.com then register and quote CA18585 as the reason for registration. \r\n\r\n Any queries please contact MultiQuote on 020 3920 8054.",
-   "published": "2026-10-20T12:18:14+01:00",
-   "deadline": "2026-11-27T17:00:00+00:00",
-   "value": 100000,
-   "region": "Any region",
-   "cpv": [
-    "45210000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/7f9a030d-c41d-4f56-8806-67c681600b21",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-89bcf7bf-dfd1-4303-bb10-a9430eb80d55",
-   "source": "Contracts Finder",
-   "title": "M6 Lune Gorge - Brickwork &amp; Blockwork",
-   "buyer": "KIER TRANSPORTATION LIMITED",
-   "description": "Kier Transportation require a subcontractor to undertake the replacement of the Brick, Blockwork &amp; Cladding required on the underside of a motorway bridge (Highgill).\r\n\r\nWe will use the Build UK Common Assessment Criteria (CAS) to ensure a consistent minimum business competence. If your company possesses necessary qualifications and is interested in bidding for this project, please email Infrastructure.procurement@kier.co.uk with your company&#039;s portfolio, relevant experience, and references for further evaluation.",
-   "published": "2026-11-16T10:15:39Z",
-   "deadline": "2026-11-27T17:00:00+00:00",
-   "value": 50000,
-   "region": "",
-   "cpv": [
-    "45262500"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/89bcf7bf-dfd1-4303-bb10-a9430eb80d55",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
   {
    "id": "CF-3396ec81-113a-4cfd-9282-2cabdcd653c7",
    "source": "Contracts Finder",
@@ -3542,25 +3504,6 @@
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
   },
   {
-   "id": "CF-3f58d7bc-0946-47c0-bd61-16cf69b5f1be",
-   "source": "Contracts Finder",
-   "title": "Dynamic Purchasing System for Retrofit Programme Delivery Services",
-   "buyer": "PROCURE PLUS HOLDINGS LIMITED",
-   "description": "Procure Plus Ltd (PP) is a social housing regeneration consortium. PP specialises in the procurement of goods, works and services for the construction and maintenance of social housing properties.\r\n\r\nProcure Plus is working with Local Energy Hub North West in establishing a dynamic purchasing system (DPS) for domestic retrofit programme delivery. The DPS is for contracting authorities and public sector organisations to contract retrofit advice, assessment and installation of measures for low-income households. A number of call-offs under the DPS will be financed via Green Home Grant LAD Phase ",
-   "published": "2021-06-02T13:56:55+01:00",
-   "deadline": "2029-02-23T17:00:00+00:00",
-   "value": 712500000,
-   "region": "North West",
-   "cpv": [
-    "45300000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/3f58d7bc-0946-47c0-bd61-16cf69b5f1be",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
    "id": "CF-174e24c2-a764-4e89-b40d-7f41afe7ac13",
    "source": "Contracts Finder",
    "title": "Dynamic Purchasing System for Commercial Retrofit",
@@ -3577,6 +3520,25 @@
     "Construction"
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/174e24c2-a764-4e89-b40d-7f41afe7ac13",
+   "first_seen": "2026-11-17T15:41:41.964401+00:00"
+  },
+  {
+   "id": "CF-3f58d7bc-0946-47c0-bd61-16cf69b5f1be",
+   "source": "Contracts Finder",
+   "title": "Dynamic Purchasing System for Retrofit Programme Delivery Services",
+   "buyer": "PROCURE PLUS HOLDINGS LIMITED",
+   "description": "Procure Plus Ltd (PP) is a social housing regeneration consortium. PP specialises in the procurement of goods, works and services for the construction and maintenance of social housing properties.\r\n\r\nProcure Plus is working with Local Energy Hub North West in establishing a dynamic purchasing system (DPS) for domestic retrofit programme delivery. The DPS is for contracting authorities and public sector organisations to contract retrofit advice, assessment and installation of measures for low-income households. A number of call-offs under the DPS will be financed via Green Home Grant LAD Phase ",
+   "published": "2021-06-02T13:56:55+01:00",
+   "deadline": "2029-02-23T17:00:00+00:00",
+   "value": 712500000,
+   "region": "North West",
+   "cpv": [
+    "45300000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/3f58d7bc-0946-47c0-bd61-16cf69b5f1be",
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
   },
   {
@@ -3597,6 +3559,25 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/47715897-8d78-43f1-b218-6fb3fc7afc57",
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
+  },
+  {
+   "id": "CF-5f7c1dbe-8dd0-48d0-8438-deb684f3a843",
+   "source": "Contracts Finder",
+   "title": "YPO - 000925 Highway Electrical Installations",
+   "buyer": "YPO",
+   "description": "YPO are looking for providers to be appointed onto a Dynamic Purchasing System (DPS) for the provision of Highway Electrical Installation Services and are seeking to appoint providers that are accredited by the National Electricity Registration Scheme (NERS) or equivalent and the Highway Electrical Registration Scheme (HERS) or equivalent. The DPS is designed to meet the needs of all public sector organisations, which includes YPO&#039;s internal requirements and any of YPO&#039;s wholly owned associated or subsidiary companies.",
+   "published": "2019-03-13T14:21:13Z",
+   "deadline": "2029-02-23T23:30:00+00:00",
+   "value": 100000000,
+   "region": "North East,North West,Yorkshire and The Humber,East Midlands,West Midlands,East of England,London,South East,South West,Scotland,Wales,Northern Ireland",
+   "cpv": [
+    "45311000 45311100 45311200"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/5f7c1dbe-8dd0-48d0-8438-deb684f3a843",
+   "first_seen": "2026-11-28T15:15:48.179741+00:00"
   },
   {
    "id": "CF-79ea80c3-8e3f-4da5-9548-22edd79323cd",
@@ -3635,6 +3616,25 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/2c749ea5-7268-4dee-9044-0022248974df",
    "first_seen": "2026-11-25T16:57:36.224791+00:00"
+  },
+  {
+   "id": "CF-3b683a43-8674-4015-8749-d6c2827c98ec",
+   "source": "Contracts Finder",
+   "title": "YPO - 000882 FM Services - Internal Fit-out and Maintenance",
+   "buyer": "YPO",
+   "description": "YPO are looking for providers to be appointed onto a Dynamic Purchasing System (DPS) for the provision of FM Services - Internal Fit out and Maintenance.  The DPS is designed to meet the needs of all public sector organisations which includes YPOs internal requirements and any of YPOs wholly owned associated or subsidiary companies.  Details regarding this opportunity can be found by following the links set out in this notice and registering your interest.",
+   "published": "2018-08-01T12:47:53+01:00",
+   "deadline": "2029-02-23T23:55:00+00:00",
+   "value": 500000000,
+   "region": "North East,North West,Yorkshire and The Humber,East Midlands,West Midlands,East of England,London,South East,South West,Scotland,Wales,Northern Ireland",
+   "cpv": [
+    "45210000 45000000 45300000 31625000 39141400 45453100 45442100"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/3b683a43-8674-4015-8749-d6c2827c98ec",
+   "first_seen": "2026-11-28T15:15:48.179741+00:00"
   },
   {
    "id": "CF-e5f5d77f-b55c-4364-92b2-d743b3ac3e09",
@@ -4685,26 +4685,6 @@
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
   },
   {
-   "id": "FTS-091292-2026",
-   "source": "Find a Tender",
-   "title": "L26041-T-MS - Civils Flexible Framework",
-   "buyer": "London Luton Airport Operations Limited",
-   "description": "London Luton Airport Operations Limited (\u201cLLA\u201d) is establishing a flexible framework to streamline the procurement and engagement of qualified, experienced professional service providers. The flexible framework will operate across multiple lots and will support the Airport in meeting its statutory and contractual obligations in the planning and delivery of maintenance and minor construction and infrastructure projects.\nThis flexible framework will provide an efficient and transparent mechanism through which LLA can access pre-qualified suppliers to compete for individual requirements (\u201cCall-Of",
-   "published": "2026-09-28T10:16:16+01:00",
-   "deadline": "2031-09-27T00:00:00+00:00",
-   "value": null,
-   "region": null,
-   "cpv": [
-    "45200000",
-    "71311100"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/091292-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
    "id": "CF-a96fcaf3-e1dc-4b17-949e-b44491278906",
    "source": "Contracts Finder",
    "title": "London and Quadrant Housing Trust - External Wall review - Fire Inspections &amp; Remedials Dynamic Purchase System (DPS)",
@@ -5310,272 +5290,6 @@
     "Supported Living"
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/b49c0173-9cd6-42b7-a65f-ebd1462bd614",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-ad062341-d6b0-4a9c-b992-94724700b1cd",
-   "source": "Contracts Finder",
-   "title": "FDIS - Weeton Resurfacing Works - FY2026/27 - Amey North Region - Northern England",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "North Region - Northern England\r\n\r\nBrief scope of works:\r\n\r\n\u2022\tResidential road resurfacing\r\n\r\n\u2022\tDriveway resurfacing\r\n\r\n\u2022\tFootway resurfacing\r\n\r\nAmey have been tasked by the DIO through the FDIS to deliver the Regional Accommodation Maintenance Service for the Central and North Regions.\r\n\r\nThis notice is a call for competition and there may not be a further notice related to this opportunity.\r\n\r\nFor Amey to accept any EoI it is ESSENTIAL that any subcontractor is:\r\n\u2022\twilling to act as Main Contractor (essential requirement);\r\n\u2022\ta Verified member of Constructionline (GOLD), relevant Work Catego",
-   "published": "2026-11-13T10:51:15Z",
-   "deadline": null,
-   "value": 348000,
-   "region": "North West",
-   "cpv": [
-    "45233220"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/ad062341-d6b0-4a9c-b992-94724700b1cd",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-ff18d2fb-9296-4a38-9fb1-614bde818aae",
-   "source": "Contracts Finder",
-   "title": "FDIS - Valley Resurfacing Works - FY2026/27 - Amey North Region",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "North Region - North Wales\r\n\r\nBrief scope of works:\r\n\r\n\u2022\tResidential road resurfacing\r\n\r\n\u2022\tDriveway resurfacing\r\n\r\n\u2022\tFootway resurfacing\r\n\r\nAmey have been tasked by the DIO through the FDIS to deliver the Regional Accommodation Maintenance Service for the Central and North Regions.\r\n\r\nThis notice is a call for competition and there may not be a further notice related to this opportunity.\r\n\r\nFor Amey to accept any EoI it is ESSENTIAL that any subcontractor is:\r\n\u2022\twilling to act as Main Contractor (essential requirement);\r\n\u2022\ta Verified member of Constructionline (GOLD), relevant Work Category MU",
-   "published": "2026-11-13T10:47:20Z",
-   "deadline": null,
-   "value": 348000,
-   "region": "Wales",
-   "cpv": [
-    "45233220"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/ff18d2fb-9296-4a38-9fb1-614bde818aae",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-cdc8f155-98dc-4926-8794-bbea8642e361",
-   "source": "Contracts Finder",
-   "title": "FDIS - Kinloss Resurfacing Works - FY2026/27 - Amey North Region - Scotland",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "North - Scotland\r\n\r\nBrief scope of works:\r\n\r\n\u2022\tResidential road resurfacing\r\n\r\n\u2022\tDriveway resurfacing\r\n\r\n\u2022\tFootway resurfacing\r\n\r\nAmey have been tasked by the DIO through the FDIS to deliver the Regional Accommodation Maintenance Service for the Central and North Regions.\r\n\r\nThis notice is a call for competition and there may not be a further notice related to this opportunity.\r\n\r\nFor Amey to accept any EoI it is ESSENTIAL that any subcontractor is:\r\n\u2022\twilling to act as Main Contractor (essential requirement);\r\n\u2022\ta Verified member of Constructionline (GOLD), relevant Work Category MUST show th",
-   "published": "2026-11-13T10:44:00Z",
-   "deadline": null,
-   "value": 348000,
-   "region": "Scotland",
-   "cpv": [
-    "45233220"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/cdc8f155-98dc-4926-8794-bbea8642e361",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-8bb50c57-2449-4a56-a61d-a2580e56cc22",
-   "source": "Contracts Finder",
-   "title": "FDIS - Helensburgh Resurfacing Works - FY2026/27 - Amey North Region - Scotland",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "North - Scotland\r\n\r\nBrief scope of works:\r\n\r\n\u2022\tResidential road resurfacing\r\n\r\n\u2022\tDriveway resurfacing\r\n\r\n\u2022\tFootway resurfacing\r\n\r\nAmey have been tasked by the DIO through the FDIS to deliver the Regional Accommodation Maintenance Service for the Central and North Regions.\r\n\r\nThis notice is a call for competition and there may not be a further notice related to this opportunity.\r\n\r\nFor Amey to accept any EoI it is ESSENTIAL that any subcontractor is:\r\n\u2022\twilling to act as Main Contractor (essential requirement);\r\n\u2022\ta Verified member of Constructionline (GOLD), relevant Work Category MUST show th",
-   "published": "2026-11-13T10:20:35Z",
-   "deadline": null,
-   "value": 348000,
-   "region": "Scotland",
-   "cpv": [
-    "45233220"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/8bb50c57-2449-4a56-a61d-a2580e56cc22",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-2a82e256-167a-4e2d-91e6-d71ce7ed27b7",
-   "source": "Contracts Finder",
-   "title": "FDIS - Fulwood Resurfacing Works - FY2026/27 - Amey North Region - Northern England",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "North - Northern England\r\n\r\nBrief scope of works:\r\n\r\n\u2022\tResidential road resurfacing\r\n\r\n\u2022\tDriveway resurfacing\r\n\r\n\u2022\tFootway resurfacing\r\n\r\nAmey have been tasked by the DIO through the FDIS to deliver the Regional Accommodation Maintenance Service for the Central and North Regions.\r\n\r\nThis notice is a call for competition and there may not be a further notice related to this opportunity.\r\n\r\nFor Amey to accept any EoI it is ESSENTIAL that any subcontractor is:\r\n\u2022\twilling to act as Main Contractor (essential requirement);\r\n\u2022\ta Verified member of Constructionline (GOLD), relevant Work Category MUST",
-   "published": "2026-11-13T10:07:16Z",
-   "deadline": null,
-   "value": 348000,
-   "region": "North West",
-   "cpv": [
-    "45233220"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/2a82e256-167a-4e2d-91e6-d71ce7ed27b7",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-c21a1fcd-0e88-4074-ba14-a98dd18d316d",
-   "source": "Contracts Finder",
-   "title": "FDIS - Chester Resurfacing Works - FY2026/27 - Amey North Region - Northern England",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "North - Northern England\r\n\r\nBrief scope of works:\r\n\r\n\u2022\tResidential road resurfacing\r\n\r\n\u2022\tDriveway resurfacing\r\n\r\n\u2022\tFootway resurfacing\r\n\r\nAmey have been tasked by the DIO through the FDIS to deliver the Regional Accommodation Maintenance Service for the Central and North Regions.\r\n\r\nThis notice is a call for competition and there may not be a further notice related to this opportunity.\r\n\r\nFor Amey to accept any EoI it is ESSENTIAL that any subcontractor is:\r\n\u2022\twilling to act as Main Contractor (essential requirement);\r\n\u2022\ta Verified member of Constructionline (GOLD), relevant Work Category MUST",
-   "published": "2026-11-13T10:04:12Z",
-   "deadline": null,
-   "value": 870000,
-   "region": "North West",
-   "cpv": [
-    "45233220"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/c21a1fcd-0e88-4074-ba14-a98dd18d316d",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-b36536f2-7ff2-43dd-a2c2-815acacd0713",
-   "source": "Contracts Finder",
-   "title": "FDIS - Catterick Resurfacing Works - FY2026/27 - Amey North Region - Northern England",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "North - Northern England\r\n\r\nBrief scope of works:\r\n\r\n\u2022\tResidential road resurfacing\r\n\r\n\u2022\tDriveway resurfacing\r\n\r\n\u2022\tFootway resurfacing\r\n\r\nAmey have been tasked by the DIO through the FDIS to deliver the Regional Accommodation Maintenance Service for the Central and North Regions.\r\n\r\nThis notice is a call for competition and there may not be a further notice related to this opportunity.\r\n\r\nFor Amey to accept any EoI it is ESSENTIAL that any subcontractor is:\r\n\u2022\twilling to act as Main Contractor (essential requirement);\r\n\u2022\ta Verified member of Constructionline (GOLD), relevant Work Category MUST",
-   "published": "2026-11-13T09:55:16Z",
-   "deadline": null,
-   "value": 870000,
-   "region": "Yorkshire and The Humber",
-   "cpv": [
-    "45233220"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/b36536f2-7ff2-43dd-a2c2-815acacd0713",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-6387f7b8-ca49-4277-9d80-44e4fefb6153",
-   "source": "Contracts Finder",
-   "title": "FDIS - Ripon Resurfacing Works - FY2026/27 - Amey Central Region -  East Midlands &amp; North",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "Central Region - East Midlands &amp; North\r\n\r\nBrief scope of works:\r\n\r\n\u2022\tResidential road resurfacing\r\n\r\n\u2022\tDriveway resurfacing\r\n\r\n\u2022\tFootway resurfacing\r\n\r\nAmey have been tasked by the DIO through the FDIS to deliver the Regional Accommodation Maintenance Service for the Central and North Regions.\r\n\r\nThis notice is a call for competition and there may not be a further notice related to this opportunity.\r\n\r\nFor Amey to accept any EoI it is ESSENTIAL that any subcontractor is:\r\n\u2022\twilling to act as Main Contractor (essential requirement);\r\n\u2022\ta Verified member of Constructionline (GOLD), relevant ",
-   "published": "2026-11-13T09:49:52Z",
-   "deadline": null,
-   "value": 348000,
-   "region": "Yorkshire and The Humber",
-   "cpv": [
-    "45233220"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/6387f7b8-ca49-4277-9d80-44e4fefb6153",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-8728806a-3e2f-4620-b040-51189fe7d749",
-   "source": "Contracts Finder",
-   "title": "FDIS - Kineton Resurfacing Works - FY2026/27 - Amey Central Region - West",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "Central Region - West\r\n\r\nBrief scope of works:\r\n\r\n\u2022\tResidential road resurfacing\r\n\r\n\u2022\tDriveway resurfacing\r\n\r\n\u2022\tFootway resurfacing\r\n\r\nAmey have been tasked by the DIO through the FDIS to deliver the Regional Accommodation Maintenance Service for the Central and North Regions.\r\n\r\nThis notice is a call for competition and there may not be a further notice related to this opportunity.\r\n\r\nFor Amey to accept any EoI it is ESSENTIAL that any subcontractor is:\r\n\u2022\twilling to act as Main Contractor (essential requirement);\r\n\u2022\ta Verified member of Constructionline (GOLD), relevant Work Category MUST sh",
-   "published": "2026-11-13T09:26:27Z",
-   "deadline": null,
-   "value": 348000,
-   "region": "West Midlands",
-   "cpv": [
-    "45233220"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/8728806a-3e2f-4620-b040-51189fe7d749",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-f652720e-81b8-4338-83df-752e0b8243bb",
-   "source": "Contracts Finder",
-   "title": "FDIS - Fulford Resurfacing Works - FY2026/27 - Amey Central Region - East Midlands &amp; North",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "Central Region - East Midlands &amp; North\r\n\r\nBrief scope of works:\r\n\r\n\u2022\tResidential road resurfacing\r\n\r\n\u2022\tDriveway resurfacing\r\n\r\n\u2022\tFootway resurfacing\r\n\r\nAmey have been tasked by the DIO through the FDIS to deliver the Regional Accommodation Maintenance Service for the Central and North Regions.\r\n\r\nThis notice is a call for competition and there may not be a further notice related to this opportunity.\r\n\r\nFor Amey to accept any EoI it is ESSENTIAL that any subcontractor is:\r\n\u2022\twilling to act as Main Contractor (essential requirement);\r\n\u2022\ta Verified member of Constructionline (GOLD), relevant ",
-   "published": "2026-11-13T09:22:28Z",
-   "deadline": null,
-   "value": 348000,
-   "region": "Yorkshire and The Humber",
-   "cpv": [
-    "45233220"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/f652720e-81b8-4338-83df-752e0b8243bb",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-12d94fa2-36a2-4efa-b756-516875f08792",
-   "source": "Contracts Finder",
-   "title": "FDIS - Dishforth Resurfacing Works - FY2026/27 - Amey Central Region - East Midlands &amp; North",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "Central Region - East Midlands &amp; North\r\n\r\nBrief scope of works:\r\n\r\n\u2022\tResidential road resurfacing\r\n\r\n\u2022\tDriveway resurfacing\r\n\r\n\u2022\tFootway resurfacing\r\n\r\nAmey have been tasked by the DIO through the FDIS to deliver the Regional Accommodation Maintenance Service for the Central and North Regions.\r\n\r\nThis notice is a call for competition and there may not be a further notice related to this opportunity.\r\n\r\nFor Amey to accept any EoI it is ESSENTIAL that any subcontractor is:\r\n\u2022\twilling to act as Main Contractor (essential requirement);\r\n\u2022\ta Verified member of Constructionline (GOLD), relevant ",
-   "published": "2026-11-13T09:19:39Z",
-   "deadline": null,
-   "value": 348000,
-   "region": "Yorkshire and The Humber",
-   "cpv": [
-    "45233220"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/12d94fa2-36a2-4efa-b756-516875f08792",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-85dd3834-d160-476a-a340-eedaaa316bc4",
-   "source": "Contracts Finder",
-   "title": "FDIS - Cranwell Resurfacing Works - FY2026/27 - Amey Central Region - East Midlands &amp; North",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "Central Region - East Midlands &amp; North\r\n\r\nBrief scope of works:\r\n\r\n\u2022\tResidential road resurfacing\r\n\r\n\u2022\tDriveway resurfacing\r\n\r\n\u2022\tFootway resurfacing\r\n\r\nAmey have been tasked by the DIO through the FDIS to deliver the Regional Accommodation Maintenance Service for the Central and North Regions.\r\n\r\nThis notice is a call for competition and there may not be a further notice related to this opportunity.\r\n\r\nFor Amey to accept any EoI it is ESSENTIAL that any subcontractor is:\r\n\u2022\twilling to act as Main Contractor (essential requirement);\r\n\u2022\ta Verified member of Constructionline (GOLD), relevant ",
-   "published": "2026-11-13T09:15:34Z",
-   "deadline": null,
-   "value": 870000,
-   "region": "East Midlands",
-   "cpv": [
-    "45233220"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/85dd3834-d160-476a-a340-eedaaa316bc4",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-1c4b4104-eee5-4eab-8eaf-86ae4eb0e987",
-   "source": "Contracts Finder",
-   "title": "FDIS - Coningsby Resurfacing Works - FY2026/27 - Amey Central Region - East Midlands &amp; North",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "Central Region - East Midlands &amp; North\r\n\r\nBrief scope of works:\r\n\r\n\u2022\tResidential road resurfacing\r\n\r\n\u2022\tDriveway resurfacing\r\n\r\n\u2022\tFootway resurfacing\r\n\r\nAmey have been tasked by the DIO through the FDIS to deliver the Regional Accommodation Maintenance Service for the Central and North Regions.\r\n\r\nThis notice is a call for competition and there may not be a further notice related to this opportunity.\r\n\r\nFor Amey to accept any EoI it is ESSENTIAL that any subcontractor is:\r\n\u2022\twilling to act as Main Contractor (essential requirement);\r\n\u2022\ta Verified member of Constructionline (GOLD), relevant ",
-   "published": "2026-11-13T09:09:13Z",
-   "deadline": null,
-   "value": 870000,
-   "region": "East Midlands",
-   "cpv": [
-    "45233220"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/1c4b4104-eee5-4eab-8eaf-86ae4eb0e987",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-78d68809-e8ab-461e-8f3b-4cfdc6951f76",
-   "source": "Contracts Finder",
-   "title": "FDIS - Colchester Resurfacing Works - FY2026/27 - Amey Central Region - East",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "Central Region - East\r\n\r\nBrief scope of works:\r\n\r\n\u2022\tResidential road resurfacing\r\n\r\n\u2022\tDriveway resurfacing\r\n\r\n\u2022\tFootway resurfacing\r\n\r\nAmey have been tasked by the DIO through the FDIS to deliver the Regional Accommodation Maintenance Service for the Central and North Regions.\r\n\r\nThis notice is a call for competition and there may not be a further notice related to this opportunity.\r\n\r\nFor Amey to accept any EoI it is ESSENTIAL that any subcontractor is:\r\n\u2022\twilling to act as Main Contractor (essential requirement);\r\n\u2022\ta Verified member of Constructionline (GOLD), relevant Work Category MUST sh",
-   "published": "2026-11-13T09:01:59Z",
-   "deadline": null,
-   "value": 870000,
-   "region": "East of England",
-   "cpv": [
-    "45233220"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/78d68809-e8ab-461e-8f3b-4cfdc6951f76",
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
   },
   {
