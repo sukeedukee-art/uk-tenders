@@ -1,104 +1,6 @@
 {
- "generated": "2026-11-29T15:17:06.667075+00:00",
+ "generated": "2026-11-30T18:44:33.515385+00:00",
  "tenders": [
-  {
-   "id": "CF-3396ec81-113a-4cfd-9282-2cabdcd653c7",
-   "source": "Contracts Finder",
-   "title": "GB-Cromer: PROC152 Car Park Re Surfacing Works",
-   "buyer": "North Norfolk District Council",
-   "description": "The Council is seeking to appoint  suitably qualified contractor to carry out it&#039;s  Contract for resurfacing works to our car parks in multiple locations.  There are seven possible locations to include, but not limited to, also the Councils has the discretion to not move forward on all locations.",
-   "published": "2026-11-02T10:10:02Z",
-   "deadline": "2026-11-30T12:00:00+00:00",
-   "value": 1000000,
-   "region": "East of England",
-   "cpv": [
-    "45213312"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/3396ec81-113a-4cfd-9282-2cabdcd653c7",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-f075e29c-9077-44f9-82a0-364f1c9faf35",
-   "source": "Contracts Finder",
-   "title": "Structural Engineer",
-   "buyer": "Thetford Town Council",
-   "description": "Thetford Town Council wishes to appoint a Structural Engineer with demonstrable experience in historic buildings, conservation projects and traditional construction.\r\n\r\nThe successful consultant will assess the structural condition of the building, develop repair recommendations, contribute to design development and support the wider consultant team in delivering a viable and fundable project.\r\n\r\nThe Structural Engineer will provide technical support throughout the Development Phase and assist in the preparation of documentation required for planning, listed building consent, cost planning and",
-   "published": "2026-11-06T09:20:40Z",
-   "deadline": "2026-11-30T12:00:00+00:00",
-   "value": 15000,
-   "region": "",
-   "cpv": [
-    "71312000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/f075e29c-9077-44f9-82a0-364f1c9faf35",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "FTS-102564-2026",
-   "source": "Find a Tender",
-   "title": "PROC-26-3457 Supply and Delivery of Modular Rapid Assembly Training Venues",
-   "buyer": "Scottish Police Authority",
-   "description": "The Scottish Police Authority have a requirement for a single Contractor to supply and deliver Modular Training Venues.",
-   "published": "2026-10-29T12:12:05Z",
-   "deadline": "2026-11-30T12:00:00+00:00",
-   "value": 500000,
-   "region": null,
-   "cpv": [
-    "44000000",
-    "44100000",
-    "44211100",
-    "45211350"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/102564-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "CF-d1d09455-4127-4681-9eb8-8a20958133a2",
-   "source": "Contracts Finder",
-   "title": "Saltash Guildhall Internal Works",
-   "buyer": "Saltash Town Council",
-   "description": "Saltash Town Council is seeking tenders from suitably qualified contractors for internal remodelling works at the Guildhall, Lower Fore Street, Saltash.\r\n\r\nThe project comprises refurbishment and adaptation works to support revised council operations and meeting functions, including:\r\n\r\nManufacture and installation of bespoke horseshoe-shaped council chamber desking accommodating approximately 20 members/users.\r\nSupply and installation of audio visual equipment to support hybrid meetings, Microsoft Teams connectivity, microphones, displays, speakers and associated control systems.\r\nInstallatio",
-   "published": "2026-11-03T09:29:33Z",
-   "deadline": "2026-11-30T16:30:00+00:00",
-   "value": 100000,
-   "region": "",
-   "cpv": [
-    "09310000 32321200 32412100 39000000 44115800 45000000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/d1d09455-4127-4681-9eb8-8a20958133a2",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "FTS-103802-2026",
-   "source": "Find a Tender",
-   "title": "Garden Landscaping",
-   "buyer": "Billericay Town Council",
-   "description": "The Town Council owns and manages a small green space known as Jim Shields Garden.  This area is situated at the end of Billericay High Street.  Post code is CM12 9BA.\nThe garden is being enhanced by a redesign project and the Council is seeking tenders from professional companies/individuals who can deliver an exceptional landscaping service.\nThe work is to take place during spring 2027 and it is required to be completed by summer 2027",
-   "published": "2026-11-02T14:48:27Z",
-   "deadline": "2026-11-30T17:00:00+00:00",
-   "value": 30000,
-   "region": null,
-   "cpv": [
-    "45112712"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/103802-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
   {
    "id": "CF-eabe2e3c-b0c0-4265-97e3-d99aefe20023",
    "source": "Contracts Finder",
@@ -1073,6 +975,25 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/103686-2026",
    "first_seen": "2026-11-19T15:27:46.624341+00:00"
+  },
+  {
+   "id": "CF-3fea91e5-633f-46cc-a903-6f4c1eadfe57",
+   "source": "Contracts Finder",
+   "title": "EKFB JV - Plastic Recycling of Materials from Site",
+   "buyer": "Eiffage Kier JV HS2 Main Civils Works, Lots C2 &amp; C3",
+   "description": "Eiffage Kier Ferrovial BAM (EKFB) JV is seeking Expressions of Interest from interested parties to remove plastic construction materials from Site in order to support the delivery of the C23 project, which forms part of the HS2 Main Works Civils Contracts. The C23 project consists of three delivery areas; North Chilterns to Aylesbury (NC2A), Calvert to Greatworth (C2G), and Greatworth to Southam (G2S).\r\n      \r\n      EKFB JV intends to run a procurement exercise to select a preferred supplier to remove plastic construction materials from Sites. \r\n      \r\n      EKFB JV may look to award multipl",
+   "published": "2026-11-30T17:40:10Z",
+   "deadline": "2026-12-14T17:00:00+00:00",
+   "value": 5000,
+   "region": "East Midlands,West Midlands,South East",
+   "cpv": [
+    "90514000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/3fea91e5-633f-46cc-a903-6f4c1eadfe57",
+   "first_seen": "2026-11-30T18:44:33.515385+00:00"
   },
   {
    "id": "CF-052f6aa6-0b4e-48e3-8aac-fb2484a150fa",
