@@ -1,163 +1,6 @@
 {
- "generated": "2026-11-30T18:44:33.515385+00:00",
+ "generated": "2026-12-02T01:41:29.563197+00:00",
  "tenders": [
-  {
-   "id": "CF-eabe2e3c-b0c0-4265-97e3-d99aefe20023",
-   "source": "Contracts Finder",
-   "title": "The Home Office Returns Reintegration Programme (HORRP)",
-   "buyer": "Home Office",
-   "description": "The Home Office Returns Reintegration Programme (HORRP) provides a range of support services to returning individuals once they are back in their country of return. \r\n\r\nThe programme supports both voluntary and enforced individuals returning from the United Kingdom (UK), including those who are returning from the community and Foreign National Offenders. \r\n\r\nThe funding will be for a 1-year period from 01/04/2027 to 31/03/2028. \r\n\r\nTo support the Home Office&#039;s key priorities of tackling irregular migration; removing those with no right to be in the UK; and protecting the vulnerable; the d",
-   "published": "2026-11-16T09:31:38Z",
-   "deadline": "2026-11-30T23:59:59+00:00",
-   "value": 0,
-   "region": "Egypt",
-   "cpv": [
-    "98910000"
-   ],
-   "categories": [
-    "Supported Accommodation"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/eabe2e3c-b0c0-4265-97e3-d99aefe20023",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "FTS-101613-2026",
-   "source": "Find a Tender",
-   "title": "Subcontractors and Specialist Contractors for Building Services - UPVC Windows and Doors",
-   "buyer": "West Dunbartonshire Council",
-   "description": "The provision is to give West Dunbartonshire Council a route to identify qualified multi-trade contractors and trade groups to deliver maintenance, routine servicing and emergency repairs to West Dunbartonshire Council buildings, including works to void properties in a multi-trade environment and a 24 hour 356 days emergency response service to be carried out in compliance with the contract conditions.\nContractors will be required to provide details on how their organisation in terms of skill, qualifications and competence that fit and meet with the specification the skills. They will need to ",
-   "published": "2026-10-27T14:31:05Z",
-   "deadline": "2026-12-01T12:00:00+00:00",
-   "value": null,
-   "region": null,
-   "cpv": [
-    "44221000",
-    "45421100",
-    "45421110",
-    "50000000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/101613-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-099247-2026",
-   "source": "Find a Tender",
-   "title": "Services for Unaccompanied Asylum Seeking Children (UASC) in Highland",
-   "buyer": "The Highland Council",
-   "description": "A holistic support service for Unaccompanied Asylum Seeking Children (UASC) referred through the National Transfer Scheme (NTS) and those arriving spontaneously within the Highland area.\nThe initial contract length will be two years (April 2027 - March 2029) with additional options to extend the contract on a yearly basis for up a further three years (March 2032).\nFunding will be provided through the UK Government's funding arrangements and the Council's ability to exercise any extension option will be dependent on the continuation of this funding supply.",
-   "published": "2026-10-21T08:54:51+01:00",
-   "deadline": "2026-12-01T12:00:00+00:00",
-   "value": 3600000,
-   "region": null,
-   "cpv": [
-    "85000000",
-    "85311300",
-    "85312000"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/099247-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-098841-2026",
-   "source": "Find a Tender",
-   "title": "2026 - Aberdeen City - Integrated Children with Disabilities Services",
-   "buyer": "Aberdeen City Council",
-   "description": "Aberdeen City Council requires the provision of an integrated specialist support service for disabled children and young people aged from birth to 18 years who have complex and/or significant care and support needs requiring a level of specialist support beyond that ordinarily available through universal, community-based or mainstream care provision. This may include children and young people with complex health, physical, learning, developmental, sensory, communication and/or behavioural support needs, including needs associated with autism. Eligibility for, and the nature of, support will be",
-   "published": "2026-10-20T10:35:30+01:00",
-   "deadline": "2026-12-01T12:00:00+00:00",
-   "value": 11475000,
-   "region": null,
-   "cpv": [
-    "85000000"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/098841-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "CF-a0446fd3-bed7-47b8-b82a-f97b083e6bcd",
-   "source": "Contracts Finder",
-   "title": "Conversion &amp; Commercial Fit-Out of 90 Hermon Hill E18 to 105-Place Nursery - HW/4699",
-   "buyer": "Happywoods Nursery",
-   "description": "Happywoods Nursery is seeking an experienced commercial main contractor to undertake the full internal conversion, refurbishment, and fit-out of 90 Hermon Hill, South Woodford, London, E18 1QB, converting a vacant former care home into a 105-place children&#039;s day nursery with top-floor administrative offices.\r\n      Scope &amp; Design Specification Summary (per Dovetail Architects Design Brief Rev 0 &amp; Drawings PL-100 to PL-122):\r\n      - Classrooms (Babies, Toddlers &amp; 3-5 Years): Forbo welded non-slip vinyl with matching cap &amp; cove; 3mm plaster skim with Dulux Matt Emulsion; Ro",
-   "published": "2026-11-27T11:20:38Z",
-   "deadline": "2026-12-01T17:00:00+00:00",
-   "value": 500000,
-   "region": "Any region",
-   "cpv": [
-    "45211350 45214000 45214100 45210000 45453100 45213100 45000000 45453000 45214200"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/a0446fd3-bed7-47b8-b82a-f97b083e6bcd",
-   "first_seen": "2026-11-27T16:22:31.624865+00:00"
-  },
-  {
-   "id": "CF-88f84b72-7275-44df-9998-78303150bf40",
-   "source": "Contracts Finder",
-   "title": "Conversion &amp; Commercial Fit-Out of 90 Hermon Hill E18 to 105-Place Nursery - HW/4699",
-   "buyer": "Happywoods Nursery",
-   "description": "Happywoods Nursery is seeking an experienced commercial main contractor to undertake the full internal conversion, refurbishment, and fit-out of 90 Hermon Hill, South Woodford, London, E18 1QB, converting a vacant former care home into a 105-place children&#039;s day nursery with top-floor administrative offices.\r\n      Scope &amp; Design Specification Summary (per Dovetail Architects Design Brief Rev 0 &amp; Drawings PL-100 to PL-122):\r\n      - Classrooms (Babies, Toddlers &amp; 3-5 Years): Forbo welded non-slip vinyl with matching cap &amp; cove; 3mm plaster skim with Dulux Matt Emulsion; Ro",
-   "published": "2026-11-23T11:30:04Z",
-   "deadline": "2026-12-01T17:00:00+00:00",
-   "value": 500000,
-   "region": "Any region",
-   "cpv": [
-    "45211350 45214000 45214100 45210000 45453100 45213100 45000000 45453000 45214200"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/88f84b72-7275-44df-9998-78303150bf40",
-   "first_seen": "2026-11-23T17:41:54.758635+00:00"
-  },
-  {
-   "id": "CF-df047a6c-d2d3-42d3-b8c8-2754c81c17fe",
-   "source": "Contracts Finder",
-   "title": "Conversion &amp; Commercial Fit-Out of 90 Hermon Hill E18 to 105-Place Nursery - HW/4699",
-   "buyer": "Happywoods Nursery",
-   "description": "Happywoods Nursery is seeking an experienced commercial main contractor to undertake the full internal conversion, refurbishment, and fit-out of 90 Hermon Hill, South Woodford, London, E18 1QB, converting a vacant former care home into a 105-place children&#039;s day nursery with top-floor administrative offices.\r\n      Scope &amp; Design Specification Summary (per Dovetail Architects Design Brief Rev 0 &amp; Drawings PL-100 to PL-122):\r\n      - Classrooms (Babies, Toddlers &amp; 3-5 Years): Forbo welded non-slip vinyl with matching cap &amp; cove; 3mm plaster skim with Dulux Matt Emulsion; Ro",
-   "published": "2026-11-19T12:30:03Z",
-   "deadline": "2026-12-01T17:00:00+00:00",
-   "value": 500000,
-   "region": "Any region",
-   "cpv": [
-    "45211350 45214000 45214100 45210000 45453100 45213100 45000000 45453000 45214200"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/df047a6c-d2d3-42d3-b8c8-2754c81c17fe",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "CF-445c3b2b-388a-430e-8cab-7af5c405e3ad",
-   "source": "Contracts Finder",
-   "title": "Conversion &amp; Commercial Fit-Out of 90 Hermon Hill E18 to 105-Place Nursery - HW/4699",
-   "buyer": "Happywoods Nursery",
-   "description": "Happywoods Nursery is seeking an experienced commercial main contractor to undertake the full internal conversion, refurbishment, and fit-out of 90 Hermon Hill, South Woodford, London, E18 1QB, converting a vacant former care home into a 105-place children&#039;s day nursery with top-floor administrative offices.\r\n      Scope &amp; Design Specification Summary (per Dovetail Architects Design Brief Rev 0 &amp; Drawings PL-100 to PL-122):\r\n      - Classrooms (Babies, Toddlers &amp; 3-5 Years): Forbo welded non-slip vinyl with matching cap &amp; cove; 3mm plaster skim with Dulux Matt Emulsion; Ro",
-   "published": "2026-11-18T12:10:03Z",
-   "deadline": "2026-12-01T17:00:00+00:00",
-   "value": 500000,
-   "region": "London,East of England",
-   "cpv": [
-    "45211350 45214000 45214100 45210000 45453100 45213100 45000000 45453000 45214200"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/445c3b2b-388a-430e-8cab-7af5c405e3ad",
-   "first_seen": "2026-11-18T15:21:34.579823+00:00"
-  },
   {
    "id": "FTS-105055-2026",
    "source": "Find a Tender",
@@ -1314,6 +1157,41 @@
    "first_seen": "2026-11-19T15:27:46.624341+00:00"
   },
   {
+   "id": "FTS-113465-2026",
+   "source": "Find a Tender",
+   "title": "PfH Heating Solutions Framework",
+   "buyer": "Procurement for Housing Ltd (t/a PfH Scotland)",
+   "description": "Established in 2004, Procurement for Housing (PfH) is a national procurement consortium dedicated to the social housing sector and\nsupported by the National Housing Federation (NHF), Chartered Institute of Housing (CIH) and HouseMark. Collectively, our Members\nmanage more than 90% of UK' social housing stock, with PfH helping them to achieve efficiency savings using a wide range of services\nincluding framework agreements, dynamic purchasing systems, spend analyses, strategy reviews, consolidated billing and comprehensive\nreporting. PfH is a contracting authority under section 2 of the Procurem",
+   "published": "2026-12-01T12:00:47Z",
+   "deadline": "2026-12-18T12:00:00+00:00",
+   "value": 708000000,
+   "region": null,
+   "cpv": [
+    "09135100",
+    "09323000",
+    "09330000",
+    "39715000",
+    "39721300",
+    "39721400",
+    "42131110",
+    "42160000",
+    "42515000",
+    "44115220",
+    "44620000",
+    "45232000",
+    "45232140",
+    "45232141",
+    "45331000",
+    "50531100",
+    "50720000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/113465-2026",
+   "first_seen": "2026-12-02T01:41:29.563197+00:00"
+  },
+  {
    "id": "FTS-110101-2026",
    "source": "Find a Tender",
    "title": "Hard Facilities Management",
@@ -1425,28 +1303,6 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/ae5b9b25-7053-418b-9c38-e5290c1e9922",
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "FTS-093151-2026",
-   "source": "Find a Tender",
-   "title": "HH108-27-HB Adult Social Care Commissioning Flexible Framework",
-   "buyer": "NHS Highland",
-   "description": "NHS Highland, acting as the Lead Agency for Integrated Health and Social Care for Adults on behalf of the Highland Health and Social Care Partnership (HHSCP), is reopening its established Flexible Framework Agreement for the provision of Adult Social Care Services across the Highland Council area.\nThis framework reopening will allow:\nexisting framework providers to apply for admission to additional service lots; and potential new providers to apply for admission to the flexible framework.\nThe services covered by the framework are:\nLot 1: Care at Home Services\nSub Lot 1A: Care at Home\nSub Lot 1",
-   "published": "2026-10-02T09:59:39+01:00",
-   "deadline": "2026-12-31T12:00:00+00:00",
-   "value": 2421000000.0,
-   "region": null,
-   "cpv": [
-    "85000000",
-    "85144100",
-    "85312100",
-    "98000000"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/093151-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
   },
   {
    "id": "FTS-112445-2026",
@@ -1585,6 +1441,31 @@
    "first_seen": "2026-11-19T15:27:46.624341+00:00"
   },
   {
+   "id": "FTS-113379-2026",
+   "source": "Find a Tender",
+   "title": "HH169-27-HB Provision of Advocacy Services for Adults with Drug and Alcohol use problems (A&B)",
+   "buyer": "NHS Highland",
+   "description": "NHS Highland, on behalf of the Argyll and Bute Alcohol and Drug Partnership (ADP), is seeking to commission an independent advocacy service for people affected by drug and alcohol use across Argyll and Bute. The Service will support individuals to understand and exercise their rights, participate in decisions affecting their lives, and access appropriate services and support. The Service will be delivered using a person-centred, trauma-informed, recovery-oriented and human rights-based approach and will seek to ensure equitable access across all localities within Argyll and Bute.",
+   "published": "2026-12-01T10:31:58Z",
+   "deadline": "2027-01-08T12:00:00+00:00",
+   "value": 332000,
+   "region": null,
+   "cpv": [
+    "75300000",
+    "85000000",
+    "85300000",
+    "85312300",
+    "85312310",
+    "85320000",
+    "85323000"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/113379-2026",
+   "first_seen": "2026-12-02T01:41:29.563197+00:00"
+  },
+  {
    "id": "FTS-112721-2026",
    "source": "Find a Tender",
    "title": "Water Quality Testing & Monitoring Services",
@@ -1695,6 +1576,28 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/111244-2026",
    "first_seen": "2026-11-24T17:13:33.571686+00:00"
+  },
+  {
+   "id": "FTS-113760-2026",
+   "source": "Find a Tender",
+   "title": "Wellbeing Services for Black & Minority Ethnic Women  who have Experienced Domestic Abuse",
+   "buyer": "The City of Edinburgh Council",
+   "description": "The City of Edinburgh Council (the Council) is seeking to be put a contract in place for the provision of Wellbeing Services for Black and Minority Ethnic Women who have Experienced Domestic Abuse, as the current contract is coming to an end. The aim of the Service is to provide specialist domestic abuse counselling sessions, complimentary therapies, advice and advocacy services and/or groupwork sessions to improve Service Users\u2019 quality of life by helping them become active citizens who are socially engaged, economically integrated and self-sufficient.",
+   "published": "2026-12-01T16:13:52Z",
+   "deadline": "2027-01-14T12:00:00+00:00",
+   "value": null,
+   "region": null,
+   "cpv": [
+    "85000000",
+    "85300000",
+    "85312000",
+    "85320000"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/113760-2026",
+   "first_seen": "2026-12-02T01:41:29.563197+00:00"
   },
   {
    "id": "FTS-112583-2026",
@@ -1949,6 +1852,25 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/094793-2026",
    "first_seen": "2026-11-19T15:27:46.624341+00:00"
+  },
+  {
+   "id": "CF-ce8d4f14-9cfa-4d2c-87c7-31d08148037d",
+   "source": "Contracts Finder",
+   "title": "Window Installations",
+   "buyer": "Westward Housing Group",
+   "description": "The proposed tender is to procure window installation contractors by geographical lots. All contractors are required to install windows via our own preferred supplier and are allowed to apply a management uplift of their choice (capped at 5%)\r\nWorks are to include:] \r\n\u2022\tWindow Installation \r\n\u2022\tAssociated external door replacement\r\n\u2022\tFrench Door Installation\r\n\u2022\tPatio Door Installation \r\n\u2022\tMake good work post installation\r\nAll contractors would have access to the Westward preferred window supply manufacturer and the rates therein.\r\n\r\nProposed Lots (x3)\r\n\r\n1. Cornwall &amp; Plymouth (All TR and P",
+   "published": "2026-11-27T11:27:54Z",
+   "deadline": "2027-02-03T12:00:00+00:00",
+   "value": 8400000,
+   "region": "North East,North West,Yorkshire and The Humber,East Midlands,West Midlands,East of England,London,South East,South West",
+   "cpv": [
+    "45421000 45421100"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/ce8d4f14-9cfa-4d2c-87c7-31d08148037d",
+   "first_seen": "2026-12-02T01:41:29.563197+00:00"
   },
   {
    "id": "CF-670f3692-293a-46e8-9022-c4a0f5098482",
