@@ -1,195 +1,6 @@
 {
- "generated": "2026-12-03T06:38:16.837649+00:00",
+ "generated": "2026-12-04T14:31:26.338226+00:00",
  "tenders": [
-  {
-   "id": "FTS-105326-2026",
-   "source": "Find a Tender",
-   "title": "Supply and Delivery of Hygiene Services and Equipment 0226",
-   "buyer": "Scotland Excel",
-   "description": "Scotland Excel is seeking to establish a multi-supplier framework agreement for the supply, delivery and servicing of hygiene products, janitorial supplies, cleaning chemicals, washroom solutions and cleaning equipment on behalf of participating local authorities and other eligible bodies across Scotland.  The scope of items covered in the framework will include but not be limited to paper towels, cleaning chemicals, hand soap, refuse sacks and cleaning equipment such as mops and buckets, vacuums, scrubber-dryers, sweepers, rotary machines, and carpet extractors.",
-   "published": "2026-11-05T15:15:20Z",
-   "deadline": "2026-12-03T12:00:00+00:00",
-   "value": 84000000,
-   "region": null,
-   "cpv": [
-    "19640000",
-    "24455000",
-    "33141118",
-    "33141123",
-    "33631600",
-    "33711430",
-    "33711900",
-    "33741100",
-    "33760000",
-    "33761000",
-    "33763000",
-    "33771000",
-    "33771100",
-    "39224000",
-    "39291000",
-    "39532000",
-    "39713400",
-    "39713410",
-    "39713420",
-    "39713430",
-    "39713431",
-    "39811100",
-    "39811200",
-    "39812100",
-    "39831200",
-    "39831300",
-    "39831600",
-    "39832100",
-    "42933100",
-    "42968200",
-    "42972000",
-    "42997300",
-    "42999000",
-    "42999100",
-    "42999200",
-    "42999300",
-    "42999400",
-    "44411000",
-    "45232460",
-    "50000000",
-    "90524100",
-    "90900000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/105326-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-105076-2026",
-   "source": "Find a Tender",
-   "title": "Crane Provision Framework",
-   "buyer": "KBS Maritime Ltd",
-   "description": "KBS Maritime is seeking to establish a multi-supplier Framework for complete third-party crane services in support of Alongside Services operations. The Framework will supplement, not replace, KBS internal Heavy Lift capability and will provide planned surge, operational resilience, out-of-hours support, concurrent-lift capacity and specialist crane capability. This Framework will also cover the supply of Crane Operatives where required.",
-   "published": "2026-11-05T11:12:08Z",
-   "deadline": "2026-12-03T15:00:00+00:00",
-   "value": null,
-   "region": null,
-   "cpv": [
-    "42414100",
-    "45510000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/105076-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-104358-2026",
-   "source": "Find a Tender",
-   "title": "CAWT PEACEPLUS EASY Project: Early Intervention Support for Children, Young People and Families presenting with Neurodevelopmental Needs (SHSCT Area)",
-   "buyer": "Regional Business Services Organisation, Procurement and Logistics Service",
-   "description": "This is a project supported by PEACEPLUS, a programme managed by the Special EU Programmes Body (SEUPB).\nThe CAWT PEACEPLUS Early Intervention Support Youth Hubs (EASY) project aims to establish new cross border early intervention support services for families with children and young people presenting with traits consistent with a neurodevelopmental type need or who have been recently diagnosed with a neurodevelopmental condition. \nBy providing help based on presenting need/symptoms, the project aims to improve outcomes for children, young people and their families by helping families' access ",
-   "published": "2026-11-03T15:40:11Z",
-   "deadline": "2026-12-03T15:00:00+00:00",
-   "value": 653870,
-   "region": null,
-   "cpv": [
-    "85000000",
-    "85100000",
-    "85323000"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/104358-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-107223-2026",
-   "source": "Find a Tender",
-   "title": "BHCC Adults Community Support and Supported Living Light Touch Dynamic Purchasing System (DPS) Admission Round 4",
-   "buyer": "Brighton and Hove City Council",
-   "description": "Brighton and Hove City Council (BHCC) established a Light Touch Dynamic Purchasing System (DPS) for the supply of services in respect of Community Support and Supported Living for adults on 4th March 2024 for an initial period of up to 5 years + with optional further extension provisions for an additional 3 years + 2 years. The end of the initial contract term of the DPS is 3rd March 2029. This Contract Notice is for the fourth admission round onto the DPS.\nThe services required fall under Schedule 3 of the Public Contracts Regulations 2015 (PCR 2015). As a result, this procurement is undertak",
-   "published": "2026-11-11T15:17:56Z",
-   "deadline": "2026-12-04T12:00:00+00:00",
-   "value": 240000000,
-   "region": null,
-   "cpv": [
-    "85000000",
-    "85300000"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/107223-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-106021-2026",
-   "source": "Find a Tender",
-   "title": "The Provision of a Mental Health Crisis Text Support Service on behalf of NHS Cheshire and Merseyside Integrated Care Board",
-   "buyer": "NHS CHESHIRE AND MERSEYSIDE INTEGRATED CARE BOARD",
-   "description": "NHS Cheshire and Merseyside is seeking to engage with the market regarding the provision of an all-age, 24-hour, 7 days a week/ 365 days a year Mental Health Crisis Text Service across Cheshire and Merseyside.\nThe service will provide immediate, accessible and inclusive text-based support for individuals experiencing a mental health crisis and will operate 24 hours a day, 365 days a year. The service is intended to be fully integrated with NHS 111 (Mental Health Option) and local crisis response pathways, ensuring seamless access to urgent mental health support and onward referral where requir",
-   "published": "2026-11-09T09:51:24Z",
-   "deadline": "2026-12-04T12:00:00+00:00",
-   "value": 1400000,
-   "region": null,
-   "cpv": [
-    "79430000",
-    "85100000",
-    "85121270",
-    "85323000"
-   ],
-   "categories": [
-    "Supported Living",
-    "Teleradiology"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/106021-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-104309-2026",
-   "source": "Find a Tender",
-   "title": "ITT for Supply of Windows & Doors for Individuals Batch 05 (T1398)",
-   "buyer": "Dundee City Council",
-   "description": "Manufacture, supply and delivery of uPVC windows and doors for Individuals Batch 05. This contract is for supply only as installation will be undertaken by DCC Construction Services.",
-   "published": "2026-11-03T14:47:22Z",
-   "deadline": "2026-12-04T12:00:00+00:00",
-   "value": 220000,
-   "region": null,
-   "cpv": [
-    "44221000",
-    "44221100",
-    "44221110"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/104309-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-103849-2026",
-   "source": "Find a Tender",
-   "title": "Flexible Framework Agreement for the Provision of Alcohol and Drug Recovery Services and Supports in South and East Ayrshire",
-   "buyer": "South Ayrshire Council",
-   "description": "This procurement exercise is a collaboration between South Ayrshire Council and East Ayrshire Council on behalf of the South Ayrshire Alcohol and Drug Partnership (SAADP) and the East Ayrshire Alcohol and Drug Partnership (EAADP), with South Ayrshire Council (the Council) acting as the lead contracting authority.\nThe Council has a requirement to establish a multi-lot Flexible Framework Agreement (FFA) comprising of a range of suitably qualified Service Providers capable of delivering high-quality alcohol and drug recovery services and supports.  The FFA is intended to create a flexible and sus",
-   "published": "2026-11-02T15:29:06Z",
-   "deadline": "2026-12-04T12:00:00+00:00",
-   "value": 11825000,
-   "region": null,
-   "cpv": [
-    "85312300",
-    "85312310",
-    "85312320",
-    "85312500",
-    "85312510",
-    "85323000"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/103849-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
   {
    "id": "CF-7a0fff75-84ee-4970-a5f2-bf63b5e8549e",
    "source": "Contracts Finder",
@@ -794,6 +605,25 @@
    "first_seen": "2026-11-19T15:27:46.624341+00:00"
   },
   {
+   "id": "FTS-114615-2026",
+   "source": "Find a Tender",
+   "title": "FDIS - Cranwell Asbestos Removal to a single large property - FY2026/27 - Amey Central Region - East Midlands",
+   "buyer": "AMEY DEFENCE SERVICES LIMITED",
+   "description": "Central Region - East Midlands & North\nAsbestos removal and management of said works to a single large property near Cranwell.",
+   "published": "2026-12-03T12:53:44Z",
+   "deadline": "2026-12-16T11:59:00+00:00",
+   "value": 50000,
+   "region": null,
+   "cpv": [
+    "45262690"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/114615-2026",
+   "first_seen": "2026-12-04T14:31:26.338226+00:00"
+  },
+  {
    "id": "FTS-108639-2026",
    "source": "Find a Tender",
    "title": "Ionad Eilean nan \u00d2ige - Phase 3",
@@ -868,6 +698,25 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/109066-2026",
    "first_seen": "2026-11-19T15:27:46.624341+00:00"
+  },
+  {
+   "id": "FTS-114642-2026",
+   "source": "Find a Tender",
+   "title": "FDIS - Cranwell replacement boilers and CCUs etc. to a plant room serving a single large domestic property - FY2026/27 - Amey Central Region - East Midlands",
+   "buyer": "AMEY DEFENCE SERVICES LIMITED",
+   "description": "Central Region - East Midlands & North\nReplacement boilers and CCUs etc. to a plant room serving a single large domestic property near Cranwell.",
+   "published": "2026-12-03T13:26:14Z",
+   "deadline": "2026-12-16T23:59:00+00:00",
+   "value": 113000,
+   "region": null,
+   "cpv": [
+    "45262690"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/114642-2026",
+   "first_seen": "2026-12-04T14:31:26.338226+00:00"
   },
   {
    "id": "FTS-107545-2026",
@@ -1049,6 +898,25 @@
    "first_seen": "2026-11-19T15:27:46.624341+00:00"
   },
   {
+   "id": "FTS-114849-2026",
+   "source": "Find a Tender",
+   "title": "Harbour Infrastructure Fabrication, Repairs and Maintenance Services - Soft Market Test",
+   "buyer": "Bristol City Council",
+   "description": "Bristol City Council is undertaking a soft market testing exercise in relation to a potential contract for Harbour infrastructure fabrication, repair and maintenance services. The purpose of this exercise is to understand supplier capability, market capacity, suitable commercial arrangements and whether the proposed scope and delivery requirements are realistic before the Council commences a formal procurement process.\nThe proposed requirement includes the repair, maintenance, supply and installation of Harbour Estate infrastructure, including waterside protection posts and railings, access ha",
+   "published": "2026-12-03T16:32:26Z",
+   "deadline": "2026-12-18T12:00:00+00:00",
+   "value": 150000,
+   "region": null,
+   "cpv": [
+    "45241000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/114849-2026",
+   "first_seen": "2026-12-04T14:31:26.338226+00:00"
+  },
+  {
    "id": "FTS-113465-2026",
    "source": "Find a Tender",
    "title": "PfH Heating Solutions Framework",
@@ -1195,6 +1063,25 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/ae5b9b25-7053-418b-9c38-e5290c1e9922",
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
+  },
+  {
+   "id": "CF-02fa41e6-2df5-44d4-a12d-9204e822ea83",
+   "source": "Contracts Finder",
+   "title": "Transitional Surge Beds Services",
+   "buyer": "Lincolnshire Community Health Services NHS Trust",
+   "description": "Lincolnshire Community Health Services NHS Trust (LCHS) is seeking suitably qualified providers to deliver Transitional Surge Bed Services to support timely hospital discharge, improve patient flow and provide short-term care for patients who no longer require acute hospital treatment.\r\n\r\nThe service will provide appropriate bed-based care and support to facilitate recovery, promote independence and enable safe onward discharge arrangements.\r\n\r\nProviders will be required to meet applicable regulatory, clinical, operational and contractual requirements, as detailed in the service specification.",
+   "published": "2026-12-03T11:19:28Z",
+   "deadline": "2026-12-31T12:00:00+00:00",
+   "value": 0,
+   "region": "East Midlands",
+   "cpv": [
+    "85100000"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/02fa41e6-2df5-44d4-a12d-9204e822ea83",
+   "first_seen": "2026-12-04T14:31:26.338226+00:00"
   },
   {
    "id": "FTS-112445-2026",
@@ -1398,6 +1285,29 @@
    "first_seen": "2026-11-27T16:22:31.624865+00:00"
   },
   {
+   "id": "FTS-114856-2026",
+   "source": "Find a Tender",
+   "title": "ITT for Multi Storey Development Single Building Assessments",
+   "buyer": "Dundee City Council",
+   "description": "Dundee City Council requires the appointment of a suitably qualified and experienced consultant to undertake Single Building Assessments (SBAs) for the Council's Multi-Storey Development portfolio.\nThe assessments shall be undertaken in accordance with the Scottish Government's Cladding Remediation Programme, the Housing (Cladding Remediation) (Scotland) Act 2024, and all associated guidance and standards.\nThe purpose of the assessment is to establish whether the buildings present any fire safety risks associated with the external wall systems and to identify any mitigation or remediation meas",
+   "published": "2026-12-03T16:40:53Z",
+   "deadline": "2027-01-11T12:00:00+00:00",
+   "value": null,
+   "region": null,
+   "cpv": [
+    "71250000",
+    "71312000",
+    "71315300",
+    "71315400",
+    "71630000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/114856-2026",
+   "first_seen": "2026-12-04T14:31:26.338226+00:00"
+  },
+  {
    "id": "FTS-110637-2026",
    "source": "Find a Tender",
    "title": "Provision of Homelessness Services in South Lanarkshire",
@@ -1494,6 +1404,167 @@
    "first_seen": "2026-11-24T17:13:33.571686+00:00"
   },
   {
+   "id": "FTS-114574-2026",
+   "source": "Find a Tender",
+   "title": "Dorset Community Ophthalmology Service",
+   "buyer": "NHS Dorset Integrated Care Board",
+   "description": "NHS Dorset is seeking a Prime Provider to deliver a Community Ophthalmology Service to the population of Dorset<br/><br/>The expected service commencement date is 01 April 2027 for a two year initial term with an extension option of 12 months.",
+   "published": "2026-12-03T11:56:08Z",
+   "deadline": "2027-01-12T17:00:00+00:00",
+   "value": 6300000.0,
+   "region": null,
+   "cpv": [
+    "85121281"
+   ],
+   "categories": [
+    "Teleradiology"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/114574-2026",
+   "first_seen": "2026-12-04T14:31:26.338226+00:00"
+  },
+  {
+   "id": "FTS-115119-2026",
+   "source": "Find a Tender",
+   "title": "Asbestos Remediation",
+   "buyer": "London Borough of Haringey",
+   "description": "Comprehensive planned, reactive, and emergency asbestos removal service across the Haringey's residential housing portfolio, including occupied and void properties, communal areas, garages, ancillary buildings, and associated housing assets.",
+   "published": "2026-12-04T12:50:22Z",
+   "deadline": "2027-01-13T00:00:00+00:00",
+   "value": 4600000,
+   "region": null,
+   "cpv": [
+    "45000000",
+    "45200000",
+    "45210000",
+    "45211000",
+    "45211100",
+    "45211200",
+    "45211300",
+    "45211310",
+    "45211320",
+    "45211340",
+    "45211341",
+    "45211350",
+    "45211370",
+    "45260000",
+    "45262000",
+    "45262600",
+    "45262660"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/115119-2026",
+   "first_seen": "2026-12-04T14:31:26.338226+00:00"
+  },
+  {
+   "id": "FTS-115087-2026",
+   "source": "Find a Tender",
+   "title": "Asbestos Remediation",
+   "buyer": "London Borough of Haringey",
+   "description": "Comprehensive planned, reactive, and emergency asbestos removal service across the Haringey's residential housing portfolio, including occupied and void properties, communal areas, garages, ancillary buildings, and associated housing assets.",
+   "published": "2026-12-04T12:16:14Z",
+   "deadline": "2027-01-13T00:00:00+00:00",
+   "value": 4600000,
+   "region": null,
+   "cpv": [
+    "45000000",
+    "45200000",
+    "45210000",
+    "45211000",
+    "45211100",
+    "45211300",
+    "45211320",
+    "45211340",
+    "45211341",
+    "45260000",
+    "45262000",
+    "45262600",
+    "45262660"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/115087-2026",
+   "first_seen": "2026-12-04T14:31:26.338226+00:00"
+  },
+  {
+   "id": "FTS-114585-2026",
+   "source": "Find a Tender",
+   "title": "Healthy Lives Dynamic Purchasing Vehicle - Category 4 Round 15 - Onboarding",
+   "buyer": "London Borough of Newham",
+   "description": "This is an opening of the Onboarding Round 15 for Category 4 - Addressing resource inequality\nRounds will open and close throughout the lifetime of the Healthy Lives Dynamic Purchasing Vehicle at the Authorities discretion.\nThe initial \"Round\" for this Healthy Lives Dynamic Purchasing Vehicle will be open for twenty eight (28) calendar days.\nFollowing on from this, each \"Round\" will be open to new or previously unsuccessful Suppliers to submit their bid.\nA new Round will be opened within forty-eight (48) hours (excluding bank holidays and weekends) of a Round closing. Please note from time to ",
+   "published": "2026-12-03T12:06:28Z",
+   "deadline": "2027-01-13T12:00:00+00:00",
+   "value": null,
+   "region": null,
+   "cpv": [
+    "85000000"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/114585-2026",
+   "first_seen": "2026-12-04T14:31:26.338226+00:00"
+  },
+  {
+   "id": "FTS-114584-2026",
+   "source": "Find a Tender",
+   "title": "Healthy Lives Dynamic Purchasing Vehicle - Category 3 Round 16 - Onboarding",
+   "buyer": "London Borough of Newham",
+   "description": "This is an opening of the Onboarding Round 16 for Category 3 - Community projects for health and wellbeing\nRounds will open and close throughout the lifetime of the Healthy Lives Dynamic Purchasing Vehicle at the Authorities discretion.\nThe initial \"Round\" for this Healthy Lives Dynamic Purchasing Vehicle will be open for twenty eight (28) calendar days.\nFollowing on from this, each \"Round\" will be open to new or previously unsuccessful Suppliers to submit their bid.\nA new Round will be opened within forty-eight (48) hours (excluding bank holidays and weekends) of a Round closing.\nPlease note ",
+   "published": "2026-12-03T12:04:37Z",
+   "deadline": "2027-01-13T12:00:00+00:00",
+   "value": null,
+   "region": null,
+   "cpv": [
+    "85000000"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/114584-2026",
+   "first_seen": "2026-12-04T14:31:26.338226+00:00"
+  },
+  {
+   "id": "FTS-114582-2026",
+   "source": "Find a Tender",
+   "title": "Healthy Lives Dynamic Purchasing Vehicle - Category 2 Round 16 - Onboarding",
+   "buyer": "London Borough of Newham",
+   "description": "This is an opening of the Onboarding Round 16 for Category 2 - Specialist all-age weight management and movement service\nRounds will open and close throughout the lifetime of the Healthy Lives Dynamic Purchasing Vehicle at the Authorities discretion.\nThe initial \"Round\" for this Healthy Lives Dynamic Purchasing Vehicle will be open for twenty eight (28) calendar days.\nFollowing on from this, each \"Round\" will be open to new or previously unsuccessful Suppliers to submit their bid. A new Round will be opened within forty-eight (48) hours (excluding bank holidays and weekends) of a Round closing",
+   "published": "2026-12-03T12:03:06Z",
+   "deadline": "2027-01-13T12:00:00+00:00",
+   "value": null,
+   "region": null,
+   "cpv": [
+    "85000000"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/114582-2026",
+   "first_seen": "2026-12-04T14:31:26.338226+00:00"
+  },
+  {
+   "id": "FTS-114578-2026",
+   "source": "Find a Tender",
+   "title": "Healthy Lives Dynamic Purchasing Vehicle - Category 1 Round 16 - Onboarding",
+   "buyer": "London Borough of Newham",
+   "description": "This is an opening of the Onboarding Round 16 for Category 1 - Specialist smoking cessation service.\nRounds will open and close throughout the lifetime of the Healthy Lives Dynamic Purchasing Vehicle at the Authorities discretion.\nThe initial \"Round\" for this Healthy Lives Dynamic Purchasing Vehicle will be open for twenty eight (28) calendar days.\nFollowing on from this, each \"Round\" will be open to new or previously unsuccessful Suppliers to submit their bid.\nA new Round will be opened within forty-eight (48) hours (excluding bank holidays and weekends) of a Round closing. Please note from t",
+   "published": "2026-12-03T11:59:43Z",
+   "deadline": "2027-01-13T12:00:00+00:00",
+   "value": null,
+   "region": null,
+   "cpv": [
+    "85000000"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/114578-2026",
+   "first_seen": "2026-12-04T14:31:26.338226+00:00"
+  },
+  {
    "id": "FTS-113760-2026",
    "source": "Find a Tender",
    "title": "Wellbeing Services for Black & Minority Ethnic Women  who have Experienced Domestic Abuse",
@@ -1575,6 +1646,36 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/5ad54ae7-b62b-4578-bfc7-eb90d8ac6a82",
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
+  },
+  {
+   "id": "FTS-114433-2026",
+   "source": "Find a Tender",
+   "title": "25EDD011 Kirkcudbright Academy \u2013 Fabric Upgrade / Autism Provision",
+   "buyer": "Dumfries and Galloway Council",
+   "description": "Kirkcudbright Academy \u2013 Fabric Upgrade / Autism Provision",
+   "published": "2026-12-03T09:28:36Z",
+   "deadline": "2027-01-19T12:00:00+00:00",
+   "value": 3075000,
+   "region": null,
+   "cpv": [
+    "45000000",
+    "45210000",
+    "45214200",
+    "45214220",
+    "45261900",
+    "45262510",
+    "45421100",
+    "45421130",
+    "45421132",
+    "45432130",
+    "45451000",
+    "45453100"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/114433-2026",
+   "first_seen": "2026-12-04T14:31:26.338226+00:00"
   },
   {
    "id": "CF-a829a229-a914-4604-b22e-a1b0c98be1c7",
@@ -1806,6 +1907,28 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/670f3692-293a-46e8-9022-c4a0f5098482",
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
+  },
+  {
+   "id": "FTS-114434-2026",
+   "source": "Find a Tender",
+   "title": "Fostering & Continuing Care Services for Children and Young People",
+   "buyer": "West Dunbartonshire Council",
+   "description": "West Dunbartonshire Council is committed to Keeping the Promise for children and young people and improving outcomes for those with care experience.\nThe Council intends to establish a framework for Fostering and Continuing Care Services for Children and Young People. The service specification has been co-produced with children, young people, families and existing partners.\nThe Council wishes to notify the market of this forthcoming opportunity and welcomes interest from registered and experienced foster care providers.",
+   "published": "2026-12-03T09:33:33Z",
+   "deadline": "2027-02-25T12:00:00+00:00",
+   "value": 25200000,
+   "region": null,
+   "cpv": [
+    "85300000",
+    "85311000",
+    "85311300",
+    "85320000"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/114434-2026",
+   "first_seen": "2026-12-04T14:31:26.338226+00:00"
   },
   {
    "id": "FTS-099557-2026",
