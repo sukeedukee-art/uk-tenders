@@ -1,63 +1,6 @@
 {
- "generated": "2026-12-04T14:31:26.338226+00:00",
+ "generated": "2026-12-05T15:22:32.321623+00:00",
  "tenders": [
-  {
-   "id": "CF-7a0fff75-84ee-4970-a5f2-bf63b5e8549e",
-   "source": "Contracts Finder",
-   "title": "EKFB JV - Supply and Delivery of First Aid Equipment &amp; Consumables",
-   "buyer": "Eiffage Kier JV HS2 Main Civils Works, Lots C2 &amp; C3",
-   "description": "Eiffage Kier Ferrovial BAM (EKFB) JV is seeking Expressions of Interest from interested parties for the supply of and delivery of First Aid equipment and consumables to support the delivery of the C23 project, which forms part of the HS2 Main Works Civils Contracts. The C23 project consists of three delivery areas; North Chilterns to Aylesbury (NC2A), Calvert to Greatworth (C2G), and Greatworth to Southam (G2S).\r\n      \r\n      EKFB JV intends to run a procurement exercise to select a preferred supplier/s of First Aid equipment and consumables, possibly on a framework agreement basis with a cal",
-   "published": "2026-11-19T16:00:06Z",
-   "deadline": "2026-12-04T17:00:00+00:00",
-   "value": 50000,
-   "region": "East Midlands,West Midlands,South East",
-   "cpv": [
-    "33100000 33140000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/7a0fff75-84ee-4970-a5f2-bf63b5e8549e",
-   "first_seen": "2026-11-20T15:05:04.744708+00:00"
-  },
-  {
-   "id": "CF-0211da5c-4889-4c4f-98f6-00dc7cc1b7c8",
-   "source": "Contracts Finder",
-   "title": "Manchester International Airport Phase 2 - Platform Civils",
-   "buyer": "Kier Transportation - CP7 NWC",
-   "description": "&quot;The planned introduction of longer train services to the Airport in response to future demand growth will mean that double stacking arrangements of trains as currently used will no longer be viable. Through the project&#039;s Delivery Steering Group, Northern and TransPennine Express have carried out analysis which has identified that additional platform capacity is needed at the airport in order to realise the full benefit of longer train services serving the airport.\r\n      \r\n      The scheme is part of a package of proposed measures in the Manchester area that are being designed/plann",
-   "published": "2026-11-23T11:10:02Z",
-   "deadline": "2026-12-04T17:00:00+00:00",
-   "value": 2500000,
-   "region": "North West,Any region",
-   "cpv": [
-    "45232452 45234116 45340000 45200000 45432112 44115100 45233250 45262210 45111240 34946000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/0211da5c-4889-4c4f-98f6-00dc7cc1b7c8",
-   "first_seen": "2026-11-23T17:41:54.758635+00:00"
-  },
-  {
-   "id": "CF-a85cfac7-7627-45e6-86b3-f648309f3e31",
-   "source": "Contracts Finder",
-   "title": "A66 Northern Trans Pennine Project(NTP) Schemes1&amp;2 - Temporary Traffic Signals Junction 40",
-   "buyer": "KIER TRANSPORTATION LIMITED",
-   "description": "Kier Infrastructure intends to engage an experienced and qualified  contractors for the Temporary Traffic Signals at Junction 40 Scheme 1&amp;2 of the A66 Northern Trans-Pennine Scheme. \r\n\r\nThe A66 upgrade will see single-lane sections of the 80km stretch between the M6 and the A1 made into dual carriageway, while key junctions will be improved. The A66 project is to be delivered in collaboration by three Tier 1 contractors, Balfour Beatty, Kier and Keltbray. The A66 project is to be delivered in collaboration by three Tier 1 contractors, Balfour Beatty, Kier and Keltbray.\r\n\r\nWe will use the B",
-   "published": "2026-11-27T10:10:44Z",
-   "deadline": "2026-12-04T17:00:00+00:00",
-   "value": 600000,
-   "region": "North West",
-   "cpv": [
-    "45316210 45316212"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/a85cfac7-7627-45e6-86b3-f648309f3e31",
-   "first_seen": "2026-11-27T16:22:31.624865+00:00"
-  },
   {
    "id": "FTS-105516-2026",
    "source": "Find a Tender",
