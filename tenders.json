@@ -1,46 +1,6 @@
 {
- "generated": "2026-12-06T15:25:18.273226+00:00",
+ "generated": "2026-12-07T18:48:33.580804+00:00",
  "tenders": [
-  {
-   "id": "FTS-105516-2026",
-   "source": "Find a Tender",
-   "title": "Temporary Traffic Management Services",
-   "buyer": "Falkirk Council",
-   "description": "Provision of Temporary Traffic Management Services at various sites within the Clackmannanshire, Falkirk and Stirling Council areas of operations. The service is to be delivered in line with the principles set out in the Traffic Signs Manual Chapter 8 (parts 1 & 2), and in accordance with the Safety at Street Works and Road Works\u2013 A Code of Practice.",
-   "published": "2026-11-06T09:23:45Z",
-   "deadline": "2026-12-07T11:00:00+00:00",
-   "value": 3100000,
-   "region": null,
-   "cpv": [
-    "34996100",
-    "45316212",
-    "63712700"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/105516-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-103756-2026",
-   "source": "Find a Tender",
-   "title": "PKC14277 Independent Advocacy Services for Children and Young people within Perth & Kinross",
-   "buyer": "Perth & Kinross Council",
-   "description": "1.1\tPerth and Kinross Council are seeking to appoint suitably qualified and experienced Contractors to provide independent advocacy services for children and young people within Perth and Kinross.",
-   "published": "2026-11-02T13:58:50Z",
-   "deadline": "2026-12-07T12:00:00+00:00",
-   "value": 375000,
-   "region": null,
-   "cpv": [
-    "85000000"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/103756-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
   {
    "id": "FTS-104619-2026",
    "source": "Find a Tender",
@@ -1591,6 +1551,25 @@
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
   },
   {
+   "id": "FTS-115771-2026",
+   "source": "Find a Tender",
+   "title": "Onsite Assessment Services (Construction) for South Lanarkshire College",
+   "buyer": "South Lanarkshire College",
+   "description": "South Lanarkshire college is seeking a Contractor for the Provision of onsite Assessment Services for construction courses.",
+   "published": "2026-12-07T16:10:48Z",
+   "deadline": "2027-01-18T12:00:00+00:00",
+   "value": null,
+   "region": null,
+   "cpv": [
+    "80210000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/115771-2026",
+   "first_seen": "2026-12-07T18:48:33.580804+00:00"
+  },
+  {
    "id": "FTS-114433-2026",
    "source": "Find a Tender",
    "title": "25EDD011 Kirkcudbright Academy \u2013 Fabric Upgrade / Autism Provision",
@@ -1657,6 +1636,30 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/767a7046-1385-4b94-be80-8ceb9214447f",
    "first_seen": "2026-11-27T16:22:31.624865+00:00"
+  },
+  {
+   "id": "FTS-115464-2026",
+   "source": "Find a Tender",
+   "title": "North Glasgow Housing Association (ng homes) - M&E Consultants Framework",
+   "buyer": "North Glasgow Housing Association Ltd.",
+   "description": "Provision of professional mechanical and electrical consultancy services to support the management, maintenance, refurbishment, new build and improvement of ng homes residential and associated property portfolio. Services may include surveys, feasibility studies, design, specification preparation, procurement support, quality inspections and technical advice for planned maintenance, compliance, sustainability and decarbonisation projects.",
+   "published": "2026-12-07T10:49:28Z",
+   "deadline": "2027-01-20T12:00:00+00:00",
+   "value": null,
+   "region": null,
+   "cpv": [
+    "71314100",
+    "71315210",
+    "71321000",
+    "71321200",
+    "71321300",
+    "71321400"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/115464-2026",
+   "first_seen": "2026-12-07T18:48:33.580804+00:00"
   },
   {
    "id": "FTS-110821-2026",
@@ -1793,25 +1796,6 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/2d5d678b-76dd-49d4-a14c-f5f88231f56e",
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "FTS-094793-2026",
-   "source": "Find a Tender",
-   "title": "Public Health Pharmacy Pseudo-Dynamic Purchasing System (PDPS) Round 9",
-   "buyer": "London Borough of Newham",
-   "description": "This notice is in relation to the publish of the onboarding round of the Public Health Pharmacy Pseudo-Dynamic Purchasing System (PDPS) (Round 9).\nThe service specification set out London Borough of Newham's (LBN) requirements in respect of the provision of public health smoking cessation, sexual health (condom provision and STI screening), needle exchange, naloxone provision and supervised consumption services.  \nOver the life of the Pseudo- Dynamic Purchasing System and in response to identified need and/or policy developments, the Council - in consultation with providers - may add services ",
-   "published": "2026-10-07T14:20:25+01:00",
-   "deadline": "2027-02-01T12:00:00+00:00",
-   "value": null,
-   "region": null,
-   "cpv": [
-    "85000000"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/094793-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
   },
   {
    "id": "CF-ce8d4f14-9cfa-4d2c-87c7-31d08148037d",
