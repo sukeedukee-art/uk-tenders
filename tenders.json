@@ -1,35 +1,6 @@
 {
- "generated": "2026-12-07T18:48:33.580804+00:00",
+ "generated": "2026-12-08T17:53:19.112564+00:00",
  "tenders": [
-  {
-   "id": "FTS-104619-2026",
-   "source": "Find a Tender",
-   "title": "Digital Connectivity Programme - 1gb Broadband Install and Service Delivery",
-   "buyer": "North Lanarkshire Council",
-   "description": "North Lanarkshire Council (the \u201cCouncil\u201d) is undertaking a major digital transformation programme to deliver gigabit capable broadband connectivity to approximately 37,000 Council owned social housing properties across the authority area. The programme is a core component of the Council\u2019s Digital Connectivity Masterplan and supports wider strategic ambitions including but not limited to:\n-Inclusive growth,\n-Tackling digital exclusion,\n-Improving access to public and digital services, and\n-Enabling technology enabled living within Council homes\nThe programme reinforces the Council\u2019s commitment ",
-   "published": "2026-11-04T12:16:36Z",
-   "deadline": "2026-12-08T12:00:00+00:00",
-   "value": 85450527,
-   "region": null,
-   "cpv": [
-    "32412100",
-    "32412110",
-    "32571000",
-    "45314000",
-    "45314320",
-    "50332000",
-    "64200000",
-    "64227000",
-    "72400000",
-    "72411000",
-    "72420000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/104619-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
   {
    "id": "FTS-104142-2026",
    "source": "Find a Tender",
@@ -1066,6 +1037,25 @@
    "first_seen": "2026-11-19T15:27:46.624341+00:00"
   },
   {
+   "id": "CF-6fd3602b-bc92-4e89-b7c4-0fc1c427f7ed",
+   "source": "Contracts Finder",
+   "title": "Bereavement Services Memorial Options",
+   "buyer": "The Borough Council of Newcastle-under-Lyme",
+   "description": "Project Scope:\r\nThe Borough Council of Newcastle-under-Lyme&#039;s Bereavement Services is seeking to engage a suitably qualified and experienced company (or companies) for the design supply and installation of memorials particularly for scattering areas at Bradwell Crematorium and Keele Cemetery.\r\nThe Council is looking to purchase two towers made form steel with a rust effect, in our newly developed scattering areas. The tower should have intricate designs that may include birds, flowers, and or other designs that are sympathetic  to  cemetery or crematorium grounds. The structure should be ",
+   "published": "2026-12-08T17:45:10Z",
+   "deadline": "2027-01-07T00:00:00+00:00",
+   "value": 12000,
+   "region": "West Midlands",
+   "cpv": [
+    "45212314"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/6fd3602b-bc92-4e89-b7c4-0fc1c427f7ed",
+   "first_seen": "2026-12-08T17:53:19.112564+00:00"
+  },
+  {
    "id": "FTS-110082-2026",
    "source": "Find a Tender",
    "title": "PKC14238  Central Heating Upgrade Phase 6",
@@ -1468,6 +1458,26 @@
    "first_seen": "2026-12-04T14:31:26.338226+00:00"
   },
   {
+   "id": "FTS-116027-2026",
+   "source": "Find a Tender",
+   "title": "Healthier Minds Wellbeing Service",
+   "buyer": "East Renfrewshire Council",
+   "description": "East Renfrewshire Council on behalf of the Health & Social Care Partnership is inviting tenders, from suitably qualified providers for the Provision of a Healthier Minds Wellbeing Service.\nEast Renfrewshire Council, on behalf of the Health and Social Care Partnership, are commissioning a refreshed service which closely aligns to existing services and our vision to deliver the Promise.  This service will deliver targeted help and support to children, young people, and families to improve mental wellbeing.\nThis procurement will be conducted via the Public Contracts Scotland - Tender portal (PCS-",
+   "published": "2026-12-08T11:55:54Z",
+   "deadline": "2027-01-14T12:00:00+00:00",
+   "value": 900000,
+   "region": null,
+   "cpv": [
+    "85000000",
+    "85311300"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/116027-2026",
+   "first_seen": "2026-12-08T17:53:19.112564+00:00"
+  },
+  {
    "id": "FTS-113760-2026",
    "source": "Find a Tender",
    "title": "Wellbeing Services for Black & Minority Ethnic Women  who have Experienced Domestic Abuse",
@@ -1636,6 +1646,25 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/767a7046-1385-4b94-be80-8ceb9214447f",
    "first_seen": "2026-11-27T16:22:31.624865+00:00"
+  },
+  {
+   "id": "FTS-116145-2026",
+   "source": "Find a Tender",
+   "title": "Teledermatology, Advice & Guidance & eTriage Services",
+   "buyer": "University Hospitals of Leicester NHS Trust",
+   "description": "Contract for the provision of Teledermatology, Advice & Guidance and eTriage services for University Hospitals of Leicester NHS Trust's Dermatology department.",
+   "published": "2026-12-08T14:25:40Z",
+   "deadline": "2027-01-20T12:00:00+00:00",
+   "value": 1.0,
+   "region": null,
+   "cpv": [
+    "85121282"
+   ],
+   "categories": [
+    "Teleradiology"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/116145-2026",
+   "first_seen": "2026-12-08T17:53:19.112564+00:00"
   },
   {
    "id": "FTS-115464-2026",
@@ -2008,6 +2037,25 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/5a52f594-8cc1-441f-989a-369fa34d8cb1",
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
+  },
+  {
+   "id": "CF-b8f02bd8-504c-4cbd-ae3d-e71d1f4b56d4",
+   "source": "Contracts Finder",
+   "title": "Resourcing partner for subcontract bids - CRS/PARTNER/2026-01",
+   "buyer": "CRS Resource Ltd",
+   "description": "CRS Resource Ltd is seeking contractors and SMEs bidding for subcontract and minor works packages on UK and Irish infrastructure projects, who would benefit from a named resourcing partner in their bid.\r\n      \r\n      We provide the supervisors, engineers, project and commercial staff, and skilled operatives your bid needs. That lets you show the capacity to deliver without carrying the headcount before you win.\r\n      \r\n      What we offer bid partners:\r\n      \r\n      Named, CV-backed people for your resource plan and organisation chart at tender stage\r\n      Supervisors, site and project eng",
+   "published": "2026-12-08T08:30:04Z",
+   "deadline": "2027-03-31T15:05:00+01:00",
+   "value": 250000,
+   "region": "North East,West Midlands,London,Yorkshire and The Humber,East Midlands,East of England,North West,South West,South East",
+   "cpv": [
+    "45220000 79600000 45222000 79620000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/b8f02bd8-504c-4cbd-ae3d-e71d1f4b56d4",
+   "first_seen": "2026-12-08T17:53:19.112564+00:00"
   },
   {
    "id": "CF-695f2255-fe6a-402b-a62e-3e3bc156f32c",
