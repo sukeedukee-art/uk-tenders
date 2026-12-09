@@ -1,48 +1,6 @@
 {
- "generated": "2026-12-08T17:53:19.112564+00:00",
+ "generated": "2026-12-09T20:15:44.380843+00:00",
  "tenders": [
-  {
-   "id": "FTS-104142-2026",
-   "source": "Find a Tender",
-   "title": "Pitch & athletics facilities repairs & maintenance in non-domestic properties (measured term contract 2027)",
-   "buyer": "East Renfrewshire Council",
-   "description": "East Renfrewshire Council is seeking to appoint an experienced and suitably qualified supplier to provide maintenance and repairs services for school pitches and athletic tracks within the Council. The services will be planned and, as and when required.\nThis procurement will be conducted via the Public Contracts Scotland - Tender portal (PCS-T). We will apply a one stage Open procedure.\nBidders must self-certify their adherence to the conditions of participation via the SPD (Scotland) in PSC-T, and may be required to submit Means of Proof before contract award. Bidders must refer to the specif",
-   "published": "2026-11-03T11:54:47Z",
-   "deadline": "2026-12-09T12:00:00+00:00",
-   "value": 400000,
-   "region": null,
-   "cpv": [
-    "37415000",
-    "45212290",
-    "50000000",
-    "50870000",
-    "77320000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/104142-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "CF-7c1cb99a-cfcf-4c81-90f3-fd2747f8b51b",
-   "source": "Contracts Finder",
-   "title": "Refurbishment and Reinstatement of Lynx Gymnastics",
-   "buyer": "SDMC Consultants Ltd",
-   "description": "The proposed project involves the refurbishment and modernisation of the existing gymnastics training centre, owned and managed by Lynx Gymnastics. The proposal is to reinstate and restore the gym to a functional state, which requires substantial reinstatement and refurbishments to rectify the damages done by the fire incident that took place in May 2026. The scheme retains the original structure, including the fa&#xE7;ade, while the interior will be refurbished and re-planned. This includes minor internal structural alterations and improvements to accessibility. \r\n      Scope of Works Include",
-   "published": "2026-12-02T12:20:04Z",
-   "deadline": "2026-12-09T14:26:00+00:00",
-   "value": 1000000,
-   "region": "Any region",
-   "cpv": [
-    "45213250 45212000 44115800 44115000 45210000 45453100 45453000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/7c1cb99a-cfcf-4c81-90f3-fd2747f8b51b",
-   "first_seen": "2026-12-03T06:38:16.837649+00:00"
-  },
   {
    "id": "CF-2792f381-b2bb-4ef9-8eb6-e6583abac74d",
    "source": "Contracts Finder",
@@ -901,6 +859,25 @@
    "first_seen": "2026-11-19T15:27:46.624341+00:00"
   },
   {
+   "id": "FTS-116563-2026",
+   "source": "Find a Tender",
+   "title": "The object of the contract is to plant a new  woodland area of Battlehill Wood.",
+   "buyer": "Aberdeenshire Council",
+   "description": "The fencing will protect young trees as they establish, allowing a woodland to form  adding to the biodversity and recreation value of the area.",
+   "published": "2026-12-09T12:31:43Z",
+   "deadline": "2026-12-21T16:30:00+00:00",
+   "value": 60000,
+   "region": null,
+   "cpv": [
+    "45342000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/116563-2026",
+   "first_seen": "2026-12-09T20:15:44.380843+00:00"
+  },
+  {
    "id": "FTS-101395-2026",
    "source": "Find a Tender",
    "title": "HAC6052 Integrated Adult Alcohol and Drug Prevention, Treatment and Recovery Service",
@@ -918,6 +895,25 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/101395-2026",
    "first_seen": "2026-11-19T15:27:46.624341+00:00"
+  },
+  {
+   "id": "CF-1e88c012-cb34-4bad-8f1c-bb3b49c4d10b",
+   "source": "Contracts Finder",
+   "title": "Survey Data Processing",
+   "buyer": "Ferrovial BAM Rail Systems",
+   "description": "FBRS JV is seeking a survey data processing software solution to support the establishment and management of Survey Control Networks (SCN), processing of survey data, and production of Topographic and Engineering Survey Baseline (TESB) and as-built deliverables.\r\n      \r\n      The software should support the import, management, analysis, and processing of HS2-provided drawings and survey datasets, enabling the efficient production of survey outputs throughout the design and construction phases.\r\n      \r\n      Suppliers should be able to demonstrate relevant experience in the provision, impleme",
+   "published": "2026-12-09T15:40:02Z",
+   "deadline": "2026-12-23T17:00:00+00:00",
+   "value": 25000,
+   "region": "Any region",
+   "cpv": [
+    "71355000 71315300 71351720 71250000 79311000 79311100"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/1e88c012-cb34-4bad-8f1c-bb3b49c4d10b",
+   "first_seen": "2026-12-09T20:15:44.380843+00:00"
   },
   {
    "id": "CF-ae5b9b25-7053-418b-9c38-e5290c1e9922",
@@ -1242,6 +1238,25 @@
    "first_seen": "2026-11-19T15:27:46.624341+00:00"
   },
   {
+   "id": "CF-438a378b-71b0-4dc7-869f-8306aa085229",
+   "source": "Contracts Finder",
+   "title": "Specialised Military Containers",
+   "buyer": "UNITE PROCUREMENT UK LIMITED",
+   "description": "Unite Procurement UK Limited (part of Unite Holding SE), on behalf of the Ministry of Defence, is seeking suppliers to join the Unite Procurement Platform to support the Specialised Military Containers \r\n\r\nThe procurement covers; \r\n\r\n\u2022\tSupply of specialised military containers, including standard and bespoke configurations for the storage, transport and deployment of equipment and materiel. \r\n\r\n\u2022\tModification and fit-out services, such as internal racking, climate control, power and lighting, security fittings and access arrangements, to meet specific operational requirements. \r\n\r\n\u2022\tMaintenanc",
+   "published": "2026-12-09T15:13:26Z",
+   "deadline": "2027-01-11T16:00:00+00:00",
+   "value": 2500000,
+   "region": "North East,North West,Yorkshire and The Humber,East Midlands,West Midlands,East of England,London,South East,South West,Scotland,Wales,Northern Ireland",
+   "cpv": [
+    "35412300 35800000 44613000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/438a378b-71b0-4dc7-869f-8306aa085229",
+   "first_seen": "2026-12-09T20:15:44.380843+00:00"
+  },
+  {
    "id": "FTS-113888-2026",
    "source": "Find a Tender",
    "title": "Asbestos Removals",
@@ -1458,6 +1473,26 @@
    "first_seen": "2026-12-04T14:31:26.338226+00:00"
   },
   {
+   "id": "FTS-116445-2026",
+   "source": "Find a Tender",
+   "title": "Healthier Minds Wellbeing Service",
+   "buyer": "East Renfrewshire Council",
+   "description": "East Renfrewshire Council on behalf of the Health & Social Care Partnership is inviting tenders, from suitably qualified providers for the Provision of a Healthier Minds Wellbeing Service.\nEast Renfrewshire Council, on behalf of the Health and Social Care Partnership, are commissioning a refreshed service which closely aligns to existing services and our vision to deliver the Promise.  This service will deliver targeted help and support to children, young people, and families to improve mental wellbeing.\nThis procurement will be conducted via the Public Contracts Scotland - Tender portal (PCS-",
+   "published": "2026-12-09T10:28:19Z",
+   "deadline": "2027-01-14T12:00:00+00:00",
+   "value": 900000,
+   "region": null,
+   "cpv": [
+    "85000000",
+    "85311300"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/116445-2026",
+   "first_seen": "2026-12-09T20:15:44.380843+00:00"
+  },
+  {
    "id": "FTS-116027-2026",
    "source": "Find a Tender",
    "title": "Healthier Minds Wellbeing Service",
@@ -1578,6 +1613,26 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/115771-2026",
    "first_seen": "2026-12-07T18:48:33.580804+00:00"
+  },
+  {
+   "id": "FTS-116721-2026",
+   "source": "Find a Tender",
+   "title": "DFS - Emma Caldwell Public Inquiry - Support and Counselling Service",
+   "buyer": "Scottish Government",
+   "description": "The Scottish Ministers require a professional psychological first aid and counselling service on behalf of the Emma Caldwell Inquiry (\u201cECI\u201d or the \u201cInquiry\u201d).  The Inquiry will take witness statements at an early stage and lead oral evidence at its hearings venue which will be broadcast via its website and YouTube channel.  During the witness statement taking phase, at Public Hearings and at all other stages, the Inquiry requires psychological first aid and counselling services to be available in order to support those providing evidence.  The appointed Service Provider must have the necessary",
+   "published": "2026-12-09T15:35:05Z",
+   "deadline": "2027-01-18T14:00:00+00:00",
+   "value": 275000,
+   "region": null,
+   "cpv": [
+    "85312300",
+    "85312320"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/116721-2026",
+   "first_seen": "2026-12-09T20:15:44.380843+00:00"
   },
   {
    "id": "FTS-114433-2026",
