@@ -1,83 +1,6 @@
 {
- "generated": "2026-12-09T20:15:44.380843+00:00",
+ "generated": "2026-12-10T22:10:50.214707+00:00",
  "tenders": [
-  {
-   "id": "CF-2792f381-b2bb-4ef9-8eb6-e6583abac74d",
-   "source": "Contracts Finder",
-   "title": "CA18675 - HC - STAC - Phase 2A, including landscaping works",
-   "buyer": "Harlow College",
-   "description": "Harlow College (the &#039;Employer&#039;) invites Tenders for the appointment of a main contractor for construction works to provide a new workshop hangar which will house an aero plane for teaching purposes, the hangar will also have modular classrooms and toilets within. Also, as part of this phase is an external canopy and infrastructure/ externals works upgrades at the Harlow Stansted Campus. (&quot;the Works&quot;).\r\n\r\nTo access this competition: \r\n\r\nRegistered:\r\nLogin to https://suppliers.multiquote.com and view the opportunity CA18675.\r\n\r\nNot registered:\r\nVisit https://suppliers.multiqu",
-   "published": "2026-11-12T14:39:13Z",
-   "deadline": "2026-12-10T12:00:00+00:00",
-   "value": 8000000,
-   "region": "Any region",
-   "cpv": [
-    "45000000 45213351"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/2792f381-b2bb-4ef9-8eb6-e6583abac74d",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "FTS-101073-2026",
-   "source": "Find a Tender",
-   "title": "Early Learning & Childcare Provision Framework (New Applicants October 2026)",
-   "buyer": "East Ayrshire Council",
-   "description": "Framework Agreement for Early Learning and Childcare Provision - New Applicants October 2026\nOCTOBER 2026 REOPENING OF FLEXIBLE FRAMEWORK - NOTE THAT FUNDED PROVIDERS ALREADY INCLUDED IN THE FRAMEWORK DO NOT REQUIRE TO RE-APPLY, THIS NOTICE IS APPLICABLE FOR NEW APPLICANTS ONLY",
-   "published": "2026-10-26T14:17:43Z",
-   "deadline": "2026-12-10T12:00:00+00:00",
-   "value": null,
-   "region": null,
-   "cpv": [
-    "80110000",
-    "85312110"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/101073-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-106687-2026",
-   "source": "Find a Tender",
-   "title": "NHSGGC Provision of Breastfeeding Support Services",
-   "buyer": "NHS Greater Glasgow and Clyde",
-   "description": "NHS GGC recognises the important contribution that third-sector organisations can make through the provision of breastfeeding peer support. Peer support offers families access to people with relevant lived experience who can provide practical, social and emotional support, complementing the clinical and professional support provided by NHS services.\nThe service will contribute to the implementation of the Scottish Government Breastfeeding and Infant Feeding Strategic Framework and NHS GGC's Infant Feeding Policy and will support the delivery and sustainability of UNICEF UK Baby Friendly standa",
-   "published": "2026-11-10T13:43:31Z",
-   "deadline": "2026-12-10T13:00:00+00:00",
-   "value": 165000,
-   "region": null,
-   "cpv": [
-    "85000000"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/106687-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "CF-04652fd9-ebe3-4d63-8922-fcdd9f564c15",
-   "source": "Contracts Finder",
-   "title": "CA18678 - Alburgh with Denton Fire Doors ITT",
-   "buyer": "Diocese of Norwich Education and Academies Trust",
-   "description": "The project comprises the replacement of existing fire doors as identified on the drawings supplied, including the removal and replacement of all associated door frames and trims, together with all necessary making good and reinstatement of surrounding finishes. \r\nThe works shall also include the testing and reinstatement of existing access control systems and associated equipment, where applicable, to ensure full operational functionality upon completion.\r\n\r\nTo access this competition: \r\n\r\nRegistered:\r\nLogin to https://suppliers.multiquote.com and view the opportunity CA18678.\r\n\r\nNot register",
-   "published": "2026-11-12T16:03:13Z",
-   "deadline": "2026-12-10T17:00:00+00:00",
-   "value": 50000,
-   "region": "Any region",
-   "cpv": [
-    "45343000 45421131"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/04652fd9-ebe3-4d63-8922-fcdd9f564c15",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
   {
    "id": "CF-5ec94fa9-00b0-4308-a2aa-c265502526aa",
    "source": "Contracts Finder",
@@ -730,6 +653,25 @@
    "first_seen": "2026-11-19T15:27:46.624341+00:00"
   },
   {
+   "id": "CF-ecfa7456-4669-48b5-b75e-c283f42ca8cd",
+   "source": "Contracts Finder",
+   "title": "West London College student computers",
+   "buyer": "West London College",
+   "description": "Suppliers may propose either new or manufacturer-refurbished/remanufactured equipment. Where refurbished equipment is offered, it must:\r\nBe fully tested and certified by the manufacturer or accredited refurbishment partner.\r\nBe supplied with a minimum 1-year warranty.\r\nBe in good cosmetic condition with no functional defects, Class A.\r\nMeet or exceed the minimum technical specification outlined in this document.\r\nClearly identify in the quotation whether devices are new or refurbished and provide the associated warranty terms.\r\nWest London College reserves the right to evaluate submissions bas",
+   "published": "2026-12-10T17:45:08Z",
+   "deadline": "2026-12-18T12:00:00+00:00",
+   "value": 300000,
+   "region": "London",
+   "cpv": [
+    "30215000 30212000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/ecfa7456-4669-48b5-b75e-c283f42ca8cd",
+   "first_seen": "2026-12-10T22:10:50.214707+00:00"
+  },
+  {
    "id": "FTS-114849-2026",
    "source": "Find a Tender",
    "title": "Harbour Infrastructure Fabrication, Repairs and Maintenance Services - Soft Market Test",
@@ -1109,6 +1051,25 @@
    "first_seen": "2026-11-19T15:27:46.624341+00:00"
   },
   {
+   "id": "CF-bc7bad12-f512-4b2a-b7c6-a092de9bc359",
+   "source": "Contracts Finder",
+   "title": "WLC Hammersmith &amp; Fulham Campus entrance lobby",
+   "buyer": "West London College",
+   "description": "This project provides new flooring and redecoration to the Level 3 Entrance\r\nLobby at WLC Hammersmith.\r\nThe outline scope of the project is as follows:\r\nReplace existing carpet tiles with new entrance mat, carpet tiles and vinyl\r\nflooring\r\nInstall new independent feature lighting circuit\r\nRedecoration\r\nSome of the works can be carried out during normal working hours with\r\ncareful segregation of work areas. It is anticipated that high traffic areas\r\nmay need to be refloored out of hours",
+   "published": "2026-12-10T17:45:06Z",
+   "deadline": "2027-01-08T12:00:00+00:00",
+   "value": 60000,
+   "region": "London",
+   "cpv": [
+    "45453100"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/bc7bad12-f512-4b2a-b7c6-a092de9bc359",
+   "first_seen": "2026-12-10T22:10:50.214707+00:00"
+  },
+  {
    "id": "FTS-113379-2026",
    "source": "Find a Tender",
    "title": "HH169-27-HB Provision of Advocacy Services for Adults with Drug and Alcohol use problems (A&B)",
@@ -1471,6 +1432,25 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/114578-2026",
    "first_seen": "2026-12-04T14:31:26.338226+00:00"
+  },
+  {
+   "id": "CF-f844047c-74ba-4a0b-85d9-f0f8492aa54c",
+   "source": "Contracts Finder",
+   "title": "Castle Dene Play Area Refurbishment Project",
+   "buyer": "Northumberland County Council",
+   "description": "1.1 Prudhoe Town Council seeks design and build proposals from experienced play area installers to provide a fit-for-purpose play area, including a range of play equipment and a surfacing scheme appropriate to Castle Dene and its users.\r\n\r\n1.2 The proposed user age range is toddlers to mid-teens. Tenderers must demonstrate how their designs meet the needs of children across this range.\r\n\r\n1.3 It is anticipated that construction work will be carried out in spring/summer 2027. Tenderers must submit an indicative programme of works and an anticipated start date, both to be agreed between the Town",
+   "published": "2026-12-10T17:09:39Z",
+   "deadline": "2027-01-14T12:00:00+00:00",
+   "value": 100000,
+   "region": "North East",
+   "cpv": [
+    "37535200"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/f844047c-74ba-4a0b-85d9-f0f8492aa54c",
+   "first_seen": "2026-12-10T22:10:50.214707+00:00"
   },
   {
    "id": "FTS-116445-2026",
@@ -1899,6 +1879,27 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/ce8d4f14-9cfa-4d2c-87c7-31d08148037d",
    "first_seen": "2026-12-02T01:41:29.563197+00:00"
+  },
+  {
+   "id": "FTS-117275-2026",
+   "source": "Find a Tender",
+   "title": "The Provision of Cladding, Fire Stopping and Curtain Wall Remedial Works at Glasgow Kelvin College, Springburn Campus",
+   "buyer": "Glasgow Kelvin College",
+   "description": "Glasgow Kelvin College is seeking a suitably qualified contractor to undertake the design, supply and installation of cladding, fire stopping and curtain wall remedial works at its Springburn Campus.",
+   "published": "2026-12-10T16:00:49Z",
+   "deadline": "2027-02-12T12:00:00+00:00",
+   "value": null,
+   "region": null,
+   "cpv": [
+    "44212381",
+    "45210000",
+    "45262650"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/117275-2026",
+   "first_seen": "2026-12-10T22:10:50.214707+00:00"
   },
   {
    "id": "CF-670f3692-293a-46e8-9022-c4a0f5098482",
@@ -3416,25 +3417,6 @@
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
   },
   {
-   "id": "CF-174e24c2-a764-4e89-b40d-7f41afe7ac13",
-   "source": "Contracts Finder",
-   "title": "Dynamic Purchasing System for Commercial Retrofit",
-   "buyer": "PROCURE PLUS HOLDINGS LIMITED",
-   "description": "Procure Plus are a value focused, not for profit company that specialises in the procurement of goods and services related to both the new build, repair, and maintenance of social housing.\r\n\r\nProcure Plus wishes to enter into an agreement for commercial (non-domestic) retrofit consultancy and works. \r\n\r\nThe DPS is intended for use by the wider public sector.",
-   "published": "2023-11-07T10:13:56Z",
-   "deadline": "2029-02-23T17:00:00+00:00",
-   "value": 215000000,
-   "region": "North East,North West,Yorkshire and The Humber,East Midlands,West Midlands,East of England,London,South East,South West,Scotland,Wales,Northern Ireland",
-   "cpv": [
-    "45300000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/174e24c2-a764-4e89-b40d-7f41afe7ac13",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
    "id": "CF-3f58d7bc-0946-47c0-bd61-16cf69b5f1be",
    "source": "Contracts Finder",
    "title": "Dynamic Purchasing System for Retrofit Programme Delivery Services",
@@ -3451,6 +3433,25 @@
     "Construction"
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/3f58d7bc-0946-47c0-bd61-16cf69b5f1be",
+   "first_seen": "2026-11-17T15:41:41.964401+00:00"
+  },
+  {
+   "id": "CF-174e24c2-a764-4e89-b40d-7f41afe7ac13",
+   "source": "Contracts Finder",
+   "title": "Dynamic Purchasing System for Commercial Retrofit",
+   "buyer": "PROCURE PLUS HOLDINGS LIMITED",
+   "description": "Procure Plus are a value focused, not for profit company that specialises in the procurement of goods and services related to both the new build, repair, and maintenance of social housing.\r\n\r\nProcure Plus wishes to enter into an agreement for commercial (non-domestic) retrofit consultancy and works. \r\n\r\nThe DPS is intended for use by the wider public sector.",
+   "published": "2023-11-07T10:13:56Z",
+   "deadline": "2029-02-23T17:00:00+00:00",
+   "value": 215000000,
+   "region": "North East,North West,Yorkshire and The Humber,East Midlands,West Midlands,East of England,London,South East,South West,Scotland,Wales,Northern Ireland",
+   "cpv": [
+    "45300000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/174e24c2-a764-4e89-b40d-7f41afe7ac13",
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
   },
   {
