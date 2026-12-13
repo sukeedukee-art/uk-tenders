@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:48:33.990383+00:00",
+ "generated": "2026-12-13T21:05:46.476230+00:00",
  "tenders": [
   {
    "id": "FTS-104189-2026",
@@ -1407,25 +1407,6 @@
    "first_seen": "2026-11-27T16:22:31.624865+00:00"
   },
   {
-   "id": "CF-7165839f-4657-4ec6-b9f1-ec486e4aa257",
-   "source": "Contracts Finder",
-   "title": "Healthy Homes Dorset 2027",
-   "buyer": "Dorset Council",
-   "description": "Dorset Council is undertaking a competitive procurement to appoint a suitably qualified and experienced provider to deliver the Healthy Homes Dorset 2027 service, replacing the existing contractual arrangements.\r\n\r\nThe service aims to improve housing conditions, reduce fuel poverty and tackle cold-related health inequalities across Dorset, Bournemouth, Christchurch and Poole.\r\n\r\nThe appointed provider will be responsible for delivering free home energy advice and referrals, identifying and securing third-party funding, assessing eligible properties and coordinating the installation of heating,",
-   "published": "2026-12-11T17:14:41Z",
-   "deadline": "2027-01-14T14:00:00+00:00",
-   "value": 16000000,
-   "region": "South West",
-   "cpv": [
-    "45321000 45232141 71314300"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/7165839f-4657-4ec6-b9f1-ec486e4aa257",
-   "first_seen": "2026-12-11T23:02:07.990737+00:00"
-  },
-  {
    "id": "CF-da4dff76-b800-40aa-bdb4-fef94897cd49",
    "source": "Contracts Finder",
    "title": "GB-Colchester: 0488-PA - Natural History Museum Tower Repairs and Re-Roof",
@@ -2268,51 +2249,6 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/43ad892e-b740-4c79-b465-3f4e3e68abfd",
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "FTS-096433-2026",
-   "source": "Find a Tender",
-   "title": "Pupil Equity Funding (PEF) Flexible Framework",
-   "buyer": "Dumfries and Galloway Council",
-   "description": "The Scottish Government has committed to providing additional funding in the form of Pupil Equity Funding (PEF), to schools as part of the Scottish Attainment Challenge programme. This funding is allocated directly to schools and is aimed at closing the poverty related attainment gap.\nThe aim of this framework agreement is to allow schools to contract compliantly with providers who will be able to support the pupil equity fund.",
-   "published": "2026-10-13T11:00:46+01:00",
-   "deadline": "2027-09-13T12:00:00+01:00",
-   "value": null,
-   "region": null,
-   "cpv": [
-    "37000000",
-    "48520000",
-    "48521000",
-    "48931000",
-    "75121000",
-    "80000000",
-    "80100000",
-    "80200000",
-    "80210000",
-    "80310000",
-    "80340000",
-    "80400000",
-    "80570000",
-    "80590000",
-    "85140000",
-    "85312300",
-    "85312310",
-    "85312320",
-    "85312400",
-    "85322000",
-    "92000000",
-    "92340000",
-    "92342000",
-    "92342100",
-    "92342200",
-    "98000000",
-    "98330000"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/096433-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
   },
   {
    "id": "CF-75f561ce-129d-4c83-ab5f-97290ac38de5",
@@ -3325,25 +3261,6 @@
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
   },
   {
-   "id": "CF-3f58d7bc-0946-47c0-bd61-16cf69b5f1be",
-   "source": "Contracts Finder",
-   "title": "Dynamic Purchasing System for Retrofit Programme Delivery Services",
-   "buyer": "PROCURE PLUS HOLDINGS LIMITED",
-   "description": "Procure Plus Ltd (PP) is a social housing regeneration consortium. PP specialises in the procurement of goods, works and services for the construction and maintenance of social housing properties.\r\n\r\nProcure Plus is working with Local Energy Hub North West in establishing a dynamic purchasing system (DPS) for domestic retrofit programme delivery. The DPS is for contracting authorities and public sector organisations to contract retrofit advice, assessment and installation of measures for low-income households. A number of call-offs under the DPS will be financed via Green Home Grant LAD Phase ",
-   "published": "2021-06-02T13:56:55+01:00",
-   "deadline": "2029-02-23T17:00:00+00:00",
-   "value": 712500000,
-   "region": "North West",
-   "cpv": [
-    "45300000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/3f58d7bc-0946-47c0-bd61-16cf69b5f1be",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
    "id": "CF-174e24c2-a764-4e89-b40d-7f41afe7ac13",
    "source": "Contracts Finder",
    "title": "Dynamic Purchasing System for Commercial Retrofit",
@@ -3360,6 +3277,25 @@
     "Construction"
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/174e24c2-a764-4e89-b40d-7f41afe7ac13",
+   "first_seen": "2026-11-17T15:41:41.964401+00:00"
+  },
+  {
+   "id": "CF-3f58d7bc-0946-47c0-bd61-16cf69b5f1be",
+   "source": "Contracts Finder",
+   "title": "Dynamic Purchasing System for Retrofit Programme Delivery Services",
+   "buyer": "PROCURE PLUS HOLDINGS LIMITED",
+   "description": "Procure Plus Ltd (PP) is a social housing regeneration consortium. PP specialises in the procurement of goods, works and services for the construction and maintenance of social housing properties.\r\n\r\nProcure Plus is working with Local Energy Hub North West in establishing a dynamic purchasing system (DPS) for domestic retrofit programme delivery. The DPS is for contracting authorities and public sector organisations to contract retrofit advice, assessment and installation of measures for low-income households. A number of call-offs under the DPS will be financed via Green Home Grant LAD Phase ",
+   "published": "2021-06-02T13:56:55+01:00",
+   "deadline": "2029-02-23T17:00:00+00:00",
+   "value": 712500000,
+   "region": "North West",
+   "cpv": [
+    "45300000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/3f58d7bc-0946-47c0-bd61-16cf69b5f1be",
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
   },
   {
