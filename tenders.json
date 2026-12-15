@@ -1,132 +1,6 @@
 {
- "generated": "2026-12-13T21:05:46.476230+00:00",
+ "generated": "2026-12-15T00:59:56.600227+00:00",
  "tenders": [
-  {
-   "id": "FTS-104189-2026",
-   "source": "Find a Tender",
-   "title": "Communal Doors and Door Entry Systems",
-   "buyer": "Procurement for Housing Ltd (t/a PfH Scotland)",
-   "description": "Established in 2004, Procurement for Housing (PfH) is a national procurement consortium dedicated to the social housing sector and supported by the National Housing Federation (NHF), Chartered Institute of Housing (CIH) and HouseMark. Collectively, our Members manage more than 90% of UK' social housing stock, with PfH helping them to achieve efficiency savings using a wide range of services including framework agreements, dynamic purchasing systems, spend analyses, strategy reviews, consolidated billing and comprehensive reporting. PfH is a contracting authority under section 2 of the Procurem",
-   "published": "2026-11-03T12:31:32Z",
-   "deadline": "2026-12-14T09:00:00+00:00",
-   "value": 80000000,
-   "region": null,
-   "cpv": [
-    "35120000",
-    "42961100",
-    "44221200",
-    "45311000",
-    "45314300",
-    "45421100"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/104189-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-110085-2026",
-   "source": "Find a Tender",
-   "title": "Independent Children's Advocacy Service",
-   "buyer": "Dumfries and Galloway Council",
-   "description": "Dumfries and Galloway Council (the Purchaser) wishes to commission children's advocacy services that:\n- are independent and professional;\n- provide individual (one-to-one) advocacy that is issue focused; and\n- meet statutory requirements and Scottish Executive priorities.\nThe service will covers such services under the following categories:\n- Advocacy services for children and young people who are or have been looked after and accommodated within or outwith the region (excluding those who are placed locally by another Local Authority) up until the age of 26.\n- Advocacy for children and young p",
-   "published": "2026-11-20T11:42:56Z",
-   "deadline": "2026-12-14T12:00:00+00:00",
-   "value": null,
-   "region": null,
-   "cpv": [
-    "85310000"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/110085-2026",
-   "first_seen": "2026-11-20T15:05:04.744708+00:00"
-  },
-  {
-   "id": "FTS-107764-2026",
-   "source": "Find a Tender",
-   "title": "Supply of Replacement Air Circuit Breakers",
-   "buyer": "Scottish Government",
-   "description": "The Scottish Ministers, Marine Directorate invite tenders for the supply of replacement Air Circuit Breakers (ACBs) and associated retrofit equipment for the 660V and 415V switchboards onboard MPV Jura and MPV Hirta.",
-   "published": "2026-11-12T17:02:53Z",
-   "deadline": "2026-12-14T12:00:00+00:00",
-   "value": 150000.0,
-   "region": null,
-   "cpv": [
-    "31210000",
-    "31212000",
-    "31220000",
-    "31681300",
-    "31712110",
-    "31712113"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/107764-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-107683-2026",
-   "source": "Find a Tender",
-   "title": "Year-round Welcome Centre",
-   "buyer": "The City of Edinburgh Council",
-   "description": "The City of Edinburgh Council (the Council) require to be put a contract in place for the provision of a year-round welcome centre to support people who are rough sleeping in Edinburgh as the current contract is coming to an end. The Welcome Centre is designed to provide accommodation and support on a short-term basis before moving people to alternative accommodation that meets their needs.",
-   "published": "2026-11-12T15:42:45Z",
-   "deadline": "2026-12-14T12:00:00+00:00",
-   "value": null,
-   "region": null,
-   "cpv": [
-    "85000000",
-    "85311000"
-   ],
-   "categories": [
-    "Supported Living",
-    "Supported Accommodation"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/107683-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-103686-2026",
-   "source": "Find a Tender",
-   "title": "Pre-Construction, Contract Administration and Post Contract Duties in Connection with the the Construction of a New Municipal Cemetery in Brandon, Suffolk",
-   "buyer": "Brandon Town Council",
-   "description": "Project Background\nBrandon Town Council invites firm priced tenders from suitably qualified and experienced consultants to provide tender preparation, contract administration and associated professional services for the development of a new municipal cemetery. West Suffolk County Council Planning Application Reference: DC/25/1445/FUL. Site: Cemetery, Manor Road, Brandon, Suffolk. Development includes change of use from agricultural land to a new municipal cemetery, creation of vehicular and pedestrian access arrangements, and construction of entrance walls and gates. Progression beyond Phase 1",
-   "published": "2026-11-02T12:20:21Z",
-   "deadline": "2026-12-14T12:00:00+00:00",
-   "value": 28000,
-   "region": null,
-   "cpv": [
-    "45215400"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/103686-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "CF-3fea91e5-633f-46cc-a903-6f4c1eadfe57",
-   "source": "Contracts Finder",
-   "title": "EKFB JV - Plastic Recycling of Materials from Site",
-   "buyer": "Eiffage Kier JV HS2 Main Civils Works, Lots C2 &amp; C3",
-   "description": "Eiffage Kier Ferrovial BAM (EKFB) JV is seeking Expressions of Interest from interested parties to remove plastic construction materials from Site in order to support the delivery of the C23 project, which forms part of the HS2 Main Works Civils Contracts. The C23 project consists of three delivery areas; North Chilterns to Aylesbury (NC2A), Calvert to Greatworth (C2G), and Greatworth to Southam (G2S).\r\n      \r\n      EKFB JV intends to run a procurement exercise to select a preferred supplier to remove plastic construction materials from Sites. \r\n      \r\n      EKFB JV may look to award multipl",
-   "published": "2026-11-30T17:40:10Z",
-   "deadline": "2026-12-14T17:00:00+00:00",
-   "value": 5000,
-   "region": "East Midlands,West Midlands,South East",
-   "cpv": [
-    "90514000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/3fea91e5-633f-46cc-a903-6f4c1eadfe57",
-   "first_seen": "2026-11-30T18:44:33.515385+00:00"
-  },
   {
    "id": "CF-052f6aa6-0b4e-48e3-8aac-fb2484a150fa",
    "source": "Contracts Finder",
@@ -687,6 +561,25 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/1e88c012-cb34-4bad-8f1c-bb3b49c4d10b",
    "first_seen": "2026-12-09T20:15:44.380843+00:00"
+  },
+  {
+   "id": "CF-45e5726d-59b5-4420-b26e-a403d8af3942",
+   "source": "Contracts Finder",
+   "title": "SUPPLY CHAIN NOTICE - WC1857736 - MSY500 - Watsons Mole Refurbishment and Extension of Slipway, Dhekelia, CYPRUS",
+   "buyer": "Ministry of Defence",
+   "description": "WC1857736 - MSY500 - Watsons Mole Refurbishment and Extension of Slipway\r\n\r\n-\tBreak out defective concrete slipway to prepare the sub-base to key in new concrete blocks.\r\n-\tAt the end of new slipway construct new concrete beam.\r\n-\tProvide sand/cement bags at the toe of ramp beam to provide protection from scouring.\r\n-\tNew slip way to be approximately 16m x 17m and is to comprise of interlocking concrete blocks.\r\n-\tRemove steel structure from the slip way.\r\n-\tNew slipway to be extended using concrete blocks and beam.\r\n-\t1No dolphin to be removed.\r\n-\tProvide rock infill/out fill to area where th",
+   "published": "2026-12-14T11:58:18Z",
+   "deadline": "2026-12-23T23:59:00+00:00",
+   "value": 600000,
+   "region": "West Midlands",
+   "cpv": [
+    "45244100"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/45e5726d-59b5-4420-b26e-a403d8af3942",
+   "first_seen": "2026-12-15T00:59:56.600227+00:00"
   },
   {
    "id": "CF-ae5b9b25-7053-418b-9c38-e5290c1e9922",
@@ -1732,6 +1625,149 @@
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
   },
   {
+   "id": "FTS-118115-2026",
+   "source": "Find a Tender",
+   "title": "ESCC-CL Approved List for the Provision of Independent Providers of Foster Care Services",
+   "buyer": "East Sussex County Council",
+   "description": "East Sussex County Council and Brighton and Hove City Council (\"the Council\") currently holds an approved list of providers (the \"Approved List\") for the provision of Independent Providers of Foster Care Services for 4 years, with an option to extend this by a further 2 years and is seeking to further add to this by reopening the approved list to offer opportunity for providers within the market to apply to join.\n The list of pre-approved providers will also be made accessible for West Sussex County Council to utilise throughout the duration of the Approved List term.  \nThe Council(s) do not g",
+   "published": "2026-12-14T13:33:46Z",
+   "deadline": "2027-01-25T12:00:00+00:00",
+   "value": 66884000,
+   "region": null,
+   "cpv": [
+    "85000000"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/118115-2026",
+   "first_seen": "2026-12-15T00:59:56.600227+00:00"
+  },
+  {
+   "id": "FTS-118104-2026",
+   "source": "Find a Tender",
+   "title": "Provision of Naval Architecture Services for Shetland Islands Council",
+   "buyer": "Shetland Islands Council",
+   "description": "Shetland Islands Council invites tenders from suitably qualified and experienced organisations for appointment to a multi-supplier Framework Agreement for the provision of naval architecture and vessel construction support services. The Framework Agreement is intended to provide the Council with access to specialist marine consultancy services to support a range of maritime projects, including vessel design, regulatory compliance, feasibility studies, vessel procurement, refits, modifications and associated technical advisory services.",
+   "published": "2026-12-14T13:19:09Z",
+   "deadline": "2027-01-25T12:00:00+00:00",
+   "value": 1000000,
+   "region": null,
+   "cpv": [
+    "50200000",
+    "50240000",
+    "51145000",
+    "71220000",
+    "71300000",
+    "71320000",
+    "71354500",
+    "71356000",
+    "98360000",
+    "98362100"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/118104-2026",
+   "first_seen": "2026-12-15T00:59:56.600227+00:00"
+  },
+  {
+   "id": "FTS-117931-2026",
+   "source": "Find a Tender",
+   "title": "HHP Investment Works Framework - Lewis & Harris",
+   "buyer": "Hebridean Housing Partnership Ltd",
+   "description": "This Invitation to Tender (ITT) is issued by Hebridean Housing Partnership Limited (HHP) for the establishment of the Lewis & Harris Investment Works Framework 2027\u20132032 (the Framework). The Framework will deliver HHP's planned investment works programme to its homes in the Isle of Lewis and Harris",
+   "published": "2026-12-14T09:56:41Z",
+   "deadline": "2027-01-29T12:00:00+00:00",
+   "value": null,
+   "region": null,
+   "cpv": [
+    "44112400",
+    "44112500",
+    "44115600",
+    "44221000",
+    "44221100",
+    "44221110",
+    "44221200",
+    "44313100",
+    "45211100",
+    "45211310",
+    "45232141",
+    "45233161",
+    "45260000",
+    "45261100",
+    "45261200",
+    "45261215",
+    "45261410",
+    "45310000",
+    "45311000",
+    "45311100",
+    "45311200",
+    "45317000",
+    "45320000",
+    "45342000",
+    "45421100",
+    "45421110",
+    "45421112",
+    "45421130",
+    "45421132",
+    "45421151"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/117931-2026",
+   "first_seen": "2026-12-15T00:59:56.600227+00:00"
+  },
+  {
+   "id": "FTS-117930-2026",
+   "source": "Find a Tender",
+   "title": "HHP Investment Works Framework - Lewis & Harris",
+   "buyer": "Hebridean Housing Partnership Ltd",
+   "description": "This Invitation to Tender (ITT) is issued by Hebridean Housing Partnership Limited (HHP) for the establishment of the Lewis & Harris Investment Works Framework 2027\u20132032 (the Framework). The Framework will deliver HHP's planned investment works programme to its homes in the Isle of Lewis and Harris",
+   "published": "2026-12-14T09:56:22Z",
+   "deadline": "2027-01-29T12:00:00+00:00",
+   "value": null,
+   "region": null,
+   "cpv": [
+    "44112400",
+    "44112500",
+    "44115600",
+    "44221000",
+    "44221100",
+    "44221110",
+    "44221200",
+    "44313100",
+    "45211100",
+    "45211310",
+    "45232141",
+    "45233161",
+    "45260000",
+    "45261100",
+    "45261200",
+    "45261215",
+    "45261410",
+    "45310000",
+    "45311000",
+    "45311100",
+    "45311200",
+    "45317000",
+    "45320000",
+    "45342000",
+    "45421100",
+    "45421110",
+    "45421112",
+    "45421130",
+    "45421132",
+    "45421151"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/117930-2026",
+   "first_seen": "2026-12-15T00:59:56.600227+00:00"
+  },
+  {
    "id": "CF-2d5d678b-76dd-49d4-a14c-f5f88231f56e",
    "source": "Contracts Finder",
    "title": "Architect for Extra Care including dementia",
@@ -2020,6 +2056,25 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/695f2255-fe6a-402b-a62e-3e3bc156f32c",
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
+  },
+  {
+   "id": "CF-11fa5c81-19b4-4d66-86be-e24ab13ef975",
+   "source": "Contracts Finder",
+   "title": "Beattie Rise and Turnpike Play Areas",
+   "buyer": "Hedge End Town Council",
+   "description": "Hedge End Town Council will be updating the existing play areas at Beattie Rise and Turnpike Way. The two new play areas are within 2 miles of each other. The existing facilities serve different catchment areas and require different approaches; Beattie Rise is aimed at children on route to the local primary schools and from the nearby housing estate. Turnpike Way is extremely popular and is sited between a primary and secondary school so this needs to be considered. Early consultation has helped to shape the future design of the play areas.",
+   "published": "2026-12-14T15:17:00Z",
+   "deadline": "2027-04-05T12:00:00+01:00",
+   "value": 169700,
+   "region": "South East",
+   "cpv": [
+    "45236210"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/11fa5c81-19b4-4d66-86be-e24ab13ef975",
+   "first_seen": "2026-12-15T00:59:56.600227+00:00"
   },
   {
    "id": "CF-1ee16628-8be7-4930-bfa2-f274f8cea2d9",
