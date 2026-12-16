@@ -1,50 +1,6 @@
 {
- "generated": "2026-12-15T00:59:56.600227+00:00",
+ "generated": "2026-12-16T02:02:39.254160+00:00",
  "tenders": [
-  {
-   "id": "CF-052f6aa6-0b4e-48e3-8aac-fb2484a150fa",
-   "source": "Contracts Finder",
-   "title": "GB-Bootle: Stanley Road, Bootle - Roof Terrace Refurbishment Works",
-   "buyer": "Plus Dane Housing Ltd.",
-   "description": "Plus Dane Housing wishes to undertake the refurbishment and renewal of the existing flat roof coverings to the roof terrace areas serving six residential properties at Stanley Road, Bootle. Bidders must be Bauder approved contractors.\r\n      The Works generally include the removal of existing timber decking, support bearers, waterproofing membranes, insulation and vapour control layers; inspection and repair of the existing plywood roof deck where required; drainage improvements including new lead-lined drainage chutes and associated outlet works; threshold and upstand alterations; replacement",
-   "published": "2026-11-18T18:10:03Z",
-   "deadline": "2026-12-15T12:00:00+00:00",
-   "value": 500000,
-   "region": "North West",
-   "cpv": [
-    "45261900"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/052f6aa6-0b4e-48e3-8aac-fb2484a150fa",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-107056-2026",
-   "source": "Find a Tender",
-   "title": "Clinical Diagnosis and Treatment",
-   "buyer": "East of England NHS collaborative Procurement Hub c/o West Suffolk NHS Foundation Trust",
-   "description": "The purpose of this framework is for the provision of Clinical Diagnosis & Treatment services that fall under the Lots listed in the ITT.\nServices offered under this framework will meet the highest industry standards and support Beneficiaries with the current and future day-to-day activities in respect of the requirements.\nThe intention is to offer an accessible and compliant route to market for organisations to easily manage multiple services, assisting Beneficiaries in the management of waiting list within services to meet NHS targets.\nThe framework will be comprised of 9 lots:\n\u2022 Lot 1 - Der",
-   "published": "2026-11-11T12:02:08Z",
-   "deadline": "2026-12-15T12:00:00+00:00",
-   "value": 15000000,
-   "region": null,
-   "cpv": [
-    "85100000",
-    "85121240",
-    "85121251",
-    "85121281",
-    "85121282",
-    "85121292",
-    "85130000"
-   ],
-   "categories": [
-    "Teleradiology"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/107056-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
   {
    "id": "FTS-107250-2026",
    "source": "Find a Tender",
@@ -1300,6 +1256,26 @@
    "first_seen": "2026-11-27T16:22:31.624865+00:00"
   },
   {
+   "id": "FTS-118868-2026",
+   "source": "Find a Tender",
+   "title": "Complex Occupational Therapy Framework",
+   "buyer": "Westminster City Council",
+   "description": "Westminster City Council is seeking to establish a multi-provider framework of suitably qualified and experienced Occupational Therapy (OT) providers to deliver complex OT assessments and interventions for adult residents.\nServices will include community-based assessments, equipment and adaptations recommendations, moving and handling assessments, and other specialist OT interventions aimed at promoting independence, wellbeing and reducing the need for ongoing care and support.\nServices will be commissioned on an activity-based, case-rate basis, with no guaranteed volume of work. The framework",
+   "published": "2026-12-15T16:36:28Z",
+   "deadline": "2027-01-15T00:00:00+00:00",
+   "value": 1801152.0,
+   "region": null,
+   "cpv": [
+    "85100000",
+    "85323000"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/118868-2026",
+   "first_seen": "2026-12-16T02:02:39.254160+00:00"
+  },
+  {
    "id": "CF-da4dff76-b800-40aa-bdb4-fef94897cd49",
    "source": "Contracts Finder",
    "title": "GB-Colchester: 0488-PA - Natural History Museum Tower Repairs and Re-Roof",
@@ -1488,6 +1464,25 @@
    "first_seen": "2026-12-07T18:48:33.580804+00:00"
   },
   {
+   "id": "CF-78fedb0f-7757-46e6-87f5-72de66e6a32a",
+   "source": "Contracts Finder",
+   "title": "CA18836 - The Northern Film and TV Studios - Construction of a New Soundstage Facility",
+   "buyer": "The Northern School of Art",
+   "description": "A Competitive Flexible Procedure comprising of a two-stage restricted tender process.\r\n\r\nThe Northern Studios Hartlepool Limited, in partnership with Hartlepool Borough Council and The Northern School of Art, is seeking to appoint a suitably qualified and experienced contractor to deliver the construction of a new, purpose-built film and television production facility at The Northern Studios in Hartlepool.\r\n\r\n\r\nTo access this competition: \r\n\r\nRegistered:\r\nLogin to https://suppliers.multiquote.com and view the opportunity CA18836.\r\n\r\nNot registered:\r\nVisit https://suppliers.multiquote.com then ",
+   "published": "2026-12-15T18:27:14Z",
+   "deadline": "2027-01-22T12:00:00+00:00",
+   "value": 11000000,
+   "region": "Any region",
+   "cpv": [
+    "45212170 45000000 45210000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/78fedb0f-7757-46e6-87f5-72de66e6a32a",
+   "first_seen": "2026-12-16T02:02:39.254160+00:00"
+  },
+  {
    "id": "FTS-117656-2026",
    "source": "Find a Tender",
    "title": "Heating Installation Services to Domestic Properties, Labour Only and Gas Servicing throughout Fife",
@@ -1604,6 +1599,25 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/110266-2026",
    "first_seen": "2026-11-21T14:25:28.260294+00:00"
+  },
+  {
+   "id": "CF-8a5a1742-c14e-404d-bdff-6638e8462719",
+   "source": "Contracts Finder",
+   "title": "Muswell Hill Playing Fields - Urgent initial security works and long term robust installations",
+   "buyer": "London Borough of Haringey",
+   "description": "The council is inviting suitably experienced and qualified Contractors/Suppliers to tender for the provision of a more robust security solution at the Coppetts Road entrance to Muswell Hill Playing Fields, in accordance with the ITT documents.",
+   "published": "2026-12-15T21:49:09Z",
+   "deadline": "2027-01-22T13:00:00+00:00",
+   "value": 90000,
+   "region": "London",
+   "cpv": [
+    "45000000 45400000 45420000 45421000 45421100 45421140 45421148"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/8a5a1742-c14e-404d-bdff-6638e8462719",
+   "first_seen": "2026-12-16T02:02:39.254160+00:00"
   },
   {
    "id": "CF-cefc308d-5a00-451b-800d-da1d2d005a3d",
@@ -1787,6 +1801,56 @@
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
   },
   {
+   "id": "FTS-118864-2026",
+   "source": "Find a Tender",
+   "title": "Whiteinch and Scotstoun Housing Association Cyclical Painterwork Contract",
+   "buyer": "Whiteinch and Scotstoun Housing Association",
+   "description": "The Contract involves cyclical painting and decoration services throughout Whiteinch and Scotstoun, Glasgow.\nThe Contract duration is initially for three years and will incorporate Whiteinch and Scotstoun Housing Association\u2019s cyclical maintenance painting and decoration requirements for financial years 2027-2028, 2028-2029 and 2029-2030.\nSubject to satisfactory performance of the Contractor, it is intended that the Contract will be further extended annually in twelve months increments up to a maximum of four years and an overall maximum contract period of seven years.\nHowever, Whiteinch and S",
+   "published": "2026-12-15T16:31:40Z",
+   "deadline": "2027-02-02T12:00:00+00:00",
+   "value": 875000,
+   "region": null,
+   "cpv": [
+    "44111400",
+    "44800000",
+    "44810000",
+    "45261220",
+    "45261221",
+    "45440000",
+    "45442100",
+    "45442110",
+    "45442120",
+    "45442180",
+    "45442190",
+    "45451000",
+    "50000000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/118864-2026",
+   "first_seen": "2026-12-16T02:02:39.254160+00:00"
+  },
+  {
+   "id": "FTS-118469-2026",
+   "source": "Find a Tender",
+   "title": "NEPO605A - Children's Advocacy, Independent People for Children and Adults Complaints and Secure Reviews - Opening 9",
+   "buyer": "Newcastle City Council",
+   "description": "This is the ninth opening of this bespoke flexible procurement originally under find a tender reference 2023/S 000-033961\nThis bespoke flexible procurement solution is under the Social and Other Specific Services EU procurement route ('Light Touch Regime'), and will be known as the Flexible Procurement Agreement (Contract) for the provision of Services for:\nLot 3 - Investigating Officers (Children and Adult Stage Two Complaints)\nLot 4 - Independent Persons (Children and Adult Stage Two Complaints)\nLot 5 - Independent Chairs for Stage Three Statutory Children's Social Care Complaints\nLot 6 - In",
+   "published": "2026-12-15T10:24:17Z",
+   "deadline": "2027-02-02T17:00:00+00:00",
+   "value": null,
+   "region": null,
+   "cpv": [
+    "85000000"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/118469-2026",
+   "first_seen": "2026-12-16T02:02:39.254160+00:00"
+  },
+  {
    "id": "CF-ce8d4f14-9cfa-4d2c-87c7-31d08148037d",
    "source": "Contracts Finder",
    "title": "Window Installations",
@@ -1804,6 +1868,25 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/ce8d4f14-9cfa-4d2c-87c7-31d08148037d",
    "first_seen": "2026-12-02T01:41:29.563197+00:00"
+  },
+  {
+   "id": "FTS-118624-2026",
+   "source": "Find a Tender",
+   "title": "28 New Housing Units, Teandallon, Evanton - Phase 3",
+   "buyer": "Highland Council",
+   "description": "28No new housing units with associated roads, parking and services.",
+   "published": "2026-12-15T13:04:20Z",
+   "deadline": "2027-02-09T12:00:00+00:00",
+   "value": null,
+   "region": null,
+   "cpv": [
+    "45000000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/118624-2026",
+   "first_seen": "2026-12-16T02:02:39.254160+00:00"
   },
   {
    "id": "FTS-117275-2026",
