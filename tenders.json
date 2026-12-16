@@ -1,120 +1,6 @@
 {
- "generated": "2026-12-16T02:02:39.254160+00:00",
+ "generated": "2026-12-16T16:52:26.523504+00:00",
  "tenders": [
-  {
-   "id": "FTS-107250-2026",
-   "source": "Find a Tender",
-   "title": "Children\u2019s Service - Seeking Children\u2019s Views",
-   "buyer": "Scottish Government",
-   "description": "The Scottish Government is seeking a Service Provider to provide a demand led service to engage with children (aged 12-15) to seek their views to support them to exercise their rights under the Education (Additional Support for Learning Act) 2004 (as amended) (the 2004 Act).",
-   "published": "2026-11-11T16:01:46Z",
-   "deadline": "2026-12-16T10:00:00+00:00",
-   "value": 520876,
-   "region": null,
-   "cpv": [
-    "85311300"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/107250-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-114615-2026",
-   "source": "Find a Tender",
-   "title": "FDIS - Cranwell Asbestos Removal to a single large property - FY2026/27 - Amey Central Region - East Midlands",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "Central Region - East Midlands & North\nAsbestos removal and management of said works to a single large property near Cranwell.",
-   "published": "2026-12-03T12:53:44Z",
-   "deadline": "2026-12-16T11:59:00+00:00",
-   "value": 50000,
-   "region": null,
-   "cpv": [
-    "45262690"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/114615-2026",
-   "first_seen": "2026-12-04T14:31:26.338226+00:00"
-  },
-  {
-   "id": "FTS-108639-2026",
-   "source": "Find a Tender",
-   "title": "Ionad Eilean nan \u00d2ige - Phase 3",
-   "buyer": "Comann Eachdraidh Eirisgeidh",
-   "description": "This document contains the Stage 1 Tender for the Community Hub project Ionad Eilean\nNa \u00d2ige.\n1.2 Tender design information is currently being prepared by the appointed design team and is\nexpected to be completed by early 2027. Comann Eachdraidh Eirisgeidh are looking to\nappoint a suitably qualified and experienced contractor on a first stage tender who will\nthen work with the team to finalise the price, scope of works and programme before being\nappointed to carry out the works.\n1.3 The first stage will comprise finalising design, programme, cost and contract conditions.\nThe appointed contract",
-   "published": "2026-11-16T16:24:57Z",
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "value": 3000000,
-   "region": null,
-   "cpv": [
-    "45000000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/108639-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-108349-2026",
-   "source": "Find a Tender",
-   "title": "General Practice Primary Care Medical Services at New Quay",
-   "buyer": "Hywel Dda University Health Board",
-   "description": "Hywel Dda University Health Board (HDUHB) is seeking bids from forward-thinking and innovative partnerships wishing to provide primary medical services for the General Medical Services (GMS) or Alternative Provider of Medical Services (APMS) Contract in the New Quay area.",
-   "published": "2026-11-16T10:51:26Z",
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "value": 9806760,
-   "region": null,
-   "cpv": [
-    "85121000"
-   ],
-   "categories": [
-    "Teleradiology"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/108349-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-108289-2026",
-   "source": "Find a Tender",
-   "title": "NHSGGC Maternity (Blossom) Financial Inclusion & Advocacy Services",
-   "buyer": "NHS Greater Glasgow and Clyde",
-   "description": "The overall aim of the service(s) is to provide an accessible, trauma-informed and person-centred financial inclusion and advocacy service for pregnant women and women in the postnatal period across NHSGGC, with a particular focus on women experiencing, or at risk of, financial hardship and inequality.",
-   "published": "2026-11-16T09:34:31Z",
-   "deadline": "2026-12-16T13:00:00+00:00",
-   "value": 250000,
-   "region": null,
-   "cpv": [
-    "85000000"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/108289-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-109066-2026",
-   "source": "Find a Tender",
-   "title": "Tier 2 Adult Weight Management Service 2027",
-   "buyer": "Hampshire County Council",
-   "description": "This procurement is being conducted in accordance with the Health Care Services (Provider Selection Regime) Regulations 2023. Hampshire County Council's Public Health is seeking to procure a tier 2 adult weight management service designed to meet the needs of eligible Hampshire residents, based on National Institute of Health and Care Excellence (NICE) guidelines. The service will be in two lots.\nLot 1: Universal service\na) A tier two weight management service, delivered face to face, at accessible venues across Hampshire along with a remote service (group or individual service) for people una",
-   "published": "2026-11-17T17:43:16Z",
-   "deadline": "2026-12-16T14:00:00+00:00",
-   "value": 5642868,
-   "region": null,
-   "cpv": [
-    "85100000"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/109066-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
   {
    "id": "FTS-114642-2026",
    "source": "Find a Tender",
@@ -1314,6 +1200,28 @@
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
   },
   {
+   "id": "FTS-119410-2026",
+   "source": "Find a Tender",
+   "title": "Provision of a Community Mental Health and Wellbeing Support for Children and Young People",
+   "buyer": "Falkirk Council",
+   "description": "The Council seeks to commission flexible, responsive and consistently high quality services. Providers shall have the capability to work with children & young people with mental health and wellbeing needs between the ages of 5 and 24 years (26 if care experienced). Service Users may have a range of support needs including specific support requirements attributed to physical disability, learning disability, mental health difficulties, sensory impairment, communication difficulties and behaviours that may challenge. Providers shall have the ability to work with Service Users who may be reluctant",
+   "published": "2026-12-16T16:16:26Z",
+   "deadline": "2027-01-18T11:00:00+00:00",
+   "value": 1432000,
+   "region": null,
+   "cpv": [
+    "85300000",
+    "85310000",
+    "85311300",
+    "85320000"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/119410-2026",
+   "first_seen": "2026-12-16T16:52:26.523504+00:00"
+  },
+  {
    "id": "FTS-115771-2026",
    "source": "Find a Tender",
    "title": "Onsite Assessment Services (Construction) for South Lanarkshire College",
@@ -1684,6 +1592,54 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/118104-2026",
    "first_seen": "2026-12-15T00:59:56.600227+00:00"
+  },
+  {
+   "id": "FTS-119112-2026",
+   "source": "Find a Tender",
+   "title": "HHP Investment Works Framework - Uist & Barra",
+   "buyer": "Hebridean Housing Partnership Ltd",
+   "description": "This Invitation to Tender (ITT) is issued by Hebridean Housing Partnership Limited (HHP) for the establishment of the Uist & Barra Investment Works Framework 2027\u20132032 (the Framework). The Framework will deliver HHP's planned investment works programme to its homes in Uist and Barra.\nPlease note this replaces the contract notice DEC570752 which was incorrectly titled.",
+   "published": "2026-12-16T11:44:21Z",
+   "deadline": "2027-01-29T12:00:00+00:00",
+   "value": null,
+   "region": null,
+   "cpv": [
+    "44112400",
+    "44112500",
+    "44115600",
+    "44221000",
+    "44221100",
+    "44221110",
+    "44221200",
+    "44313100",
+    "45211100",
+    "45211310",
+    "45232141",
+    "45233161",
+    "45260000",
+    "45261100",
+    "45261200",
+    "45261215",
+    "45261410",
+    "45310000",
+    "45311000",
+    "45311100",
+    "45311200",
+    "45317000",
+    "45320000",
+    "45342000",
+    "45421100",
+    "45421110",
+    "45421112",
+    "45421130",
+    "45421132",
+    "45421151"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/119112-2026",
+   "first_seen": "2026-12-16T16:52:26.523504+00:00"
   },
   {
    "id": "FTS-117931-2026",
