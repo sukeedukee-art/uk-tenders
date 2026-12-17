@@ -1,88 +1,6 @@
 {
- "generated": "2026-12-16T16:52:26.523504+00:00",
+ "generated": "2026-12-17T12:38:49.700168+00:00",
  "tenders": [
-  {
-   "id": "FTS-114642-2026",
-   "source": "Find a Tender",
-   "title": "FDIS - Cranwell replacement boilers and CCUs etc. to a plant room serving a single large domestic property - FY2026/27 - Amey Central Region - East Midlands",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "description": "Central Region - East Midlands & North\nReplacement boilers and CCUs etc. to a plant room serving a single large domestic property near Cranwell.",
-   "published": "2026-12-03T13:26:14Z",
-   "deadline": "2026-12-16T23:59:00+00:00",
-   "value": 113000,
-   "region": null,
-   "cpv": [
-    "45262690"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/114642-2026",
-   "first_seen": "2026-12-04T14:31:26.338226+00:00"
-  },
-  {
-   "id": "FTS-107545-2026",
-   "source": "Find a Tender",
-   "title": "NHSDG Estates & Property - Term Joinery Contractor",
-   "buyer": "Dumfries and Galloway Health Board",
-   "description": "The key services being sought are in relation to Term Joinery Contractor are planned works, routine maintenance works, and unplanned reactive works from time to time. In addition, a 365 day emergency on call service is to be provided as part of this service and is applicable to NHSDG Estates properties throughout Dumfries & Galloway.",
-   "published": "2026-11-12T13:18:08Z",
-   "deadline": "2026-12-17T12:00:00+00:00",
-   "value": 180000,
-   "region": null,
-   "cpv": [
-    "45420000",
-    "45421000",
-    "50700000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/107545-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-107409-2026",
-   "source": "Find a Tender",
-   "title": "NHSDG Estates & Property Grounds Maintenance",
-   "buyer": "Dumfries and Galloway Health Board",
-   "description": "The contract to be tendered by NHS Dumfries & Galloway (the \u201cAuthority) is for the direct provision of the estate wide grounds maintenance services.  The works will be to the Estates open spaces, pathways, common grounds, shrub beds and wooded areas, mainly located within the boundaries of the Estates properties.",
-   "published": "2026-11-12T09:53:51Z",
-   "deadline": "2026-12-17T12:00:00+00:00",
-   "value": 300000,
-   "region": null,
-   "cpv": [
-    "45112700",
-    "77310000",
-    "77314000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/107409-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "FTS-107400-2026",
-   "source": "Find a Tender",
-   "title": "NHSDG Estates & Property Grounds Maintenance",
-   "buyer": "Dumfries and Galloway Health Board",
-   "description": "The contract to be tendered by NHS Dumfries & Galloway (the \u201cAuthority) is for the direct provision of the estate wide grounds maintenance services.  The works will be to the Estates open spaces, pathways, common grounds, shrub beds and wooded areas, mainly located within the boundaries of the Estates properties.",
-   "published": "2026-11-12T09:45:17Z",
-   "deadline": "2026-12-17T12:00:00+00:00",
-   "value": 300000,
-   "region": null,
-   "cpv": [
-    "45112700",
-    "77310000",
-    "77314000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/107400-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
   {
    "id": "FTS-105634-2026",
    "source": "Find a Tender",
@@ -1824,6 +1742,26 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/ce8d4f14-9cfa-4d2c-87c7-31d08148037d",
    "first_seen": "2026-12-02T01:41:29.563197+00:00"
+  },
+  {
+   "id": "FTS-119594-2026",
+   "source": "Find a Tender",
+   "title": "New Town Quarter, Edinburgh \u2013 Mid-Market Rent Residential Development",
+   "buyer": "The Wheatley Housing Group Limited",
+   "description": "Pre-Construction Services Agreement (PCSA) and potential Main Works Contract for the delivery of 108 Mid-Market Rent homes within a single residential block.",
+   "published": "2026-12-17T10:34:02Z",
+   "deadline": "2027-02-05T12:00:00+00:00",
+   "value": 30000000,
+   "region": null,
+   "cpv": [
+    "45210000",
+    "45211000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/119594-2026",
+   "first_seen": "2026-12-17T12:38:49.700168+00:00"
   },
   {
    "id": "FTS-118624-2026",
