@@ -1,228 +1,6 @@
 {
- "generated": "2026-12-17T12:38:49.700168+00:00",
+ "generated": "2026-12-18T12:14:38.902197+00:00",
  "tenders": [
-  {
-   "id": "FTS-105634-2026",
-   "source": "Find a Tender",
-   "title": "Chilton Grove",
-   "buyer": "London Borough of Southwark",
-   "description": "works will include:Recovering of flat roof. Partial cladding  Removal and reinstatement of windows incorporating new cills/drips Replacement of balustrading to staircase areas Replacement of taircase windows New communal lighting Partial FED replacement Fire stopping External Landscaping works",
-   "published": "2026-11-06T11:48:39Z",
-   "deadline": "2026-12-18T00:00:00+00:00",
-   "value": 4000000,
-   "region": null,
-   "cpv": [
-    "45000000",
-    "45200000",
-    "45260000",
-    "45261000",
-    "45261100",
-    "45261200",
-    "45261210",
-    "45261211",
-    "45261212",
-    "45261213",
-    "45261214",
-    "45261215",
-    "45261220",
-    "45261221",
-    "45261222",
-    "45261300",
-    "45261310",
-    "45261320",
-    "45261400",
-    "45261410",
-    "45261420",
-    "45261900",
-    "45261910",
-    "45261920",
-    "45262000",
-    "45262100",
-    "45262110",
-    "45262120",
-    "45262200",
-    "45262210",
-    "45262211",
-    "45262212",
-    "45262213",
-    "45262220",
-    "45262300",
-    "45262310",
-    "45262311",
-    "45262320",
-    "45262321",
-    "45262330",
-    "45262340",
-    "45262350",
-    "45262360",
-    "45262370",
-    "45262400",
-    "45262410",
-    "45262420",
-    "45262421",
-    "45262422",
-    "45262423",
-    "45262424",
-    "45262425",
-    "45262426",
-    "45262500",
-    "45262510",
-    "45262511",
-    "45262512",
-    "45262520",
-    "45262521",
-    "45262522",
-    "45262600",
-    "45262610",
-    "45262620",
-    "45262630",
-    "45262640",
-    "45262650",
-    "45262660",
-    "45262670",
-    "45262680",
-    "45262690",
-    "45262700",
-    "45262710",
-    "45262800",
-    "45262900",
-    "71000000",
-    "71400000",
-    "71410000",
-    "71420000",
-    "71421000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/105634-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "CF-afd07786-47ca-48b3-9ea9-8518b0e5a29a",
-   "source": "Contracts Finder",
-   "title": "MOD FM Maintenance East Anglia",
-   "buyer": "VIVO DEFENCE SERVICES LIMITED",
-   "description": "We are seeking expressions of interest from experienced Facilities Management providers to support the delivery of Facilities Maintenance services across the East Anglia region as part of the Ministry of Defence (MOD) Future Defence Infrastructure Services (FDIS) contract.\r\nThe anticipated annual contract value is approximately &#xA3;6 million per annum, with potential for additional workload and revenue growth subject to operational requirements, contract performance, and future programme demands.\r\nThe successful supplier will be responsible for the delivery of planned preventative maintenanc",
-   "published": "2026-11-19T12:51:25Z",
-   "deadline": "2026-12-18T12:00:00+00:00",
-   "value": 6000000,
-   "region": "East of England",
-   "cpv": [
-    "45000000 50000000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/afd07786-47ca-48b3-9ea9-8518b0e5a29a",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
-  {
-   "id": "CF-ecfa7456-4669-48b5-b75e-c283f42ca8cd",
-   "source": "Contracts Finder",
-   "title": "West London College student computers",
-   "buyer": "West London College",
-   "description": "Suppliers may propose either new or manufacturer-refurbished/remanufactured equipment. Where refurbished equipment is offered, it must:\r\nBe fully tested and certified by the manufacturer or accredited refurbishment partner.\r\nBe supplied with a minimum 1-year warranty.\r\nBe in good cosmetic condition with no functional defects, Class A.\r\nMeet or exceed the minimum technical specification outlined in this document.\r\nClearly identify in the quotation whether devices are new or refurbished and provide the associated warranty terms.\r\nWest London College reserves the right to evaluate submissions bas",
-   "published": "2026-12-10T17:45:08Z",
-   "deadline": "2026-12-18T12:00:00+00:00",
-   "value": 300000,
-   "region": "London",
-   "cpv": [
-    "30215000 30212000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/ecfa7456-4669-48b5-b75e-c283f42ca8cd",
-   "first_seen": "2026-12-10T22:10:50.214707+00:00"
-  },
-  {
-   "id": "FTS-114849-2026",
-   "source": "Find a Tender",
-   "title": "Harbour Infrastructure Fabrication, Repairs and Maintenance Services - Soft Market Test",
-   "buyer": "Bristol City Council",
-   "description": "Bristol City Council is undertaking a soft market testing exercise in relation to a potential contract for Harbour infrastructure fabrication, repair and maintenance services. The purpose of this exercise is to understand supplier capability, market capacity, suitable commercial arrangements and whether the proposed scope and delivery requirements are realistic before the Council commences a formal procurement process.\nThe proposed requirement includes the repair, maintenance, supply and installation of Harbour Estate infrastructure, including waterside protection posts and railings, access ha",
-   "published": "2026-12-03T16:32:26Z",
-   "deadline": "2026-12-18T12:00:00+00:00",
-   "value": 150000,
-   "region": null,
-   "cpv": [
-    "45241000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/114849-2026",
-   "first_seen": "2026-12-04T14:31:26.338226+00:00"
-  },
-  {
-   "id": "FTS-113465-2026",
-   "source": "Find a Tender",
-   "title": "PfH Heating Solutions Framework",
-   "buyer": "Procurement for Housing Ltd (t/a PfH Scotland)",
-   "description": "Established in 2004, Procurement for Housing (PfH) is a national procurement consortium dedicated to the social housing sector and\nsupported by the National Housing Federation (NHF), Chartered Institute of Housing (CIH) and HouseMark. Collectively, our Members\nmanage more than 90% of UK' social housing stock, with PfH helping them to achieve efficiency savings using a wide range of services\nincluding framework agreements, dynamic purchasing systems, spend analyses, strategy reviews, consolidated billing and comprehensive\nreporting. PfH is a contracting authority under section 2 of the Procurem",
-   "published": "2026-12-01T12:00:47Z",
-   "deadline": "2026-12-18T12:00:00+00:00",
-   "value": 708000000,
-   "region": null,
-   "cpv": [
-    "09135100",
-    "09323000",
-    "09330000",
-    "39715000",
-    "39721300",
-    "39721400",
-    "42131110",
-    "42160000",
-    "42515000",
-    "44115220",
-    "44620000",
-    "45232000",
-    "45232140",
-    "45232141",
-    "45331000",
-    "50531100",
-    "50720000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/113465-2026",
-   "first_seen": "2026-12-02T01:41:29.563197+00:00"
-  },
-  {
-   "id": "FTS-110101-2026",
-   "source": "Find a Tender",
-   "title": "Hard Facilities Management",
-   "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
-   "description": "Hard Facilities Management Services across multiple lots for Public Services Delivery Scotland sites across Scotland.",
-   "published": "2026-11-20T12:00:51Z",
-   "deadline": "2026-12-18T12:00:00+00:00",
-   "value": null,
-   "region": null,
-   "cpv": [
-    "31625100",
-    "31625200",
-    "35111500",
-    "39370000",
-    "39715000",
-    "42161000",
-    "44221200",
-    "44221220",
-    "45232430",
-    "45332200",
-    "50700000",
-    "50711000",
-    "50712000",
-    "71421000",
-    "90922000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/110101-2026",
-   "first_seen": "2026-11-20T15:05:04.744708+00:00"
-  },
   {
    "id": "FTS-109975-2026",
    "source": "Find a Tender",
@@ -617,6 +395,25 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/112721-2026",
    "first_seen": "2026-11-27T16:22:31.624865+00:00"
+  },
+  {
+   "id": "CF-7ebf5cdd-07c6-48ac-8e1c-3a4b6c90d472",
+   "source": "Contracts Finder",
+   "title": "Reinforcement Fabricator - Heads",
+   "buyer": "Sizewell C Limited",
+   "description": "CWA requires a specialist Supplier to fabricate and deliver reinforcement for four Intake Heads and two Outfall Heads at Avonmouth, in accordance with the construction programme and specified quality requirements.\r\n      4x Intake Heads x 355.22t each - Provisional total 1,420.88t\r\n      2x Outfall Heads x 222.04t each - Provisional total 44.08t\r\n      Total - 1,864.96t\r\n      The quantities shown are provisional and will be confirmed through detailed design and accepted Bar Bending Schedules. Any contingency allowance shall be identified separately.\r\n      The scope covers reinforcement cutti",
+   "published": "2026-12-18T09:10:11Z",
+   "deadline": "2027-01-08T17:00:00+00:00",
+   "value": 10000000,
+   "region": "South West",
+   "cpv": [
+    "14622000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/7ebf5cdd-07c6-48ac-8e1c-3a4b6c90d472",
+   "first_seen": "2026-12-18T12:14:38.902197+00:00"
   },
   {
    "id": "CF-d311c7b6-087f-4e73-86ba-2416fb4cbf86",
@@ -1097,6 +894,28 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/da4dff76-b800-40aa-bdb4-fef94897cd49",
    "first_seen": "2026-11-27T16:22:31.624865+00:00"
+  },
+  {
+   "id": "FTS-119876-2026",
+   "source": "Find a Tender",
+   "title": "What Would It Take? Community Support for Children Affected by Disabilities",
+   "buyer": "West Dunbartonshire Council",
+   "description": "West Dunbartonshire Health and Social Care Partnership is seeking an experienced provider to deliver a flexible, community-based support service for children and young people affected by disabilities and their families. The service will adopt a whole-family, outcome-focused approach and be delivered in line with GIRFEC, The Promise and the objectives of the What Would It Take? Children's Services Plan.",
+   "published": "2026-12-17T15:06:20Z",
+   "deadline": "2027-01-15T12:00:00+00:00",
+   "value": 700000,
+   "region": null,
+   "cpv": [
+    "85300000",
+    "85311300",
+    "85312000",
+    "85312120"
+   ],
+   "categories": [
+    "Supported Living"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/119876-2026",
+   "first_seen": "2026-12-18T12:14:38.902197+00:00"
   },
   {
    "id": "CF-5ad54ae7-b62b-4578-bfc7-eb90d8ac6a82",
@@ -1654,6 +1473,25 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/117930-2026",
    "first_seen": "2026-12-15T00:59:56.600227+00:00"
+  },
+  {
+   "id": "CF-e04934cf-87f2-4c07-97f8-b0502c702b8e",
+   "source": "Contracts Finder",
+   "title": "GB-Middlesbrough: Middlesbrough Tower - Building Remedial Works",
+   "buyer": "Teesside University",
+   "description": "Middlesbrough Tower - Building Remedial Works. The access code on the Delta Esourcing system is Access Code: 826V85HXVY",
+   "published": "2026-12-18T10:40:03Z",
+   "deadline": "2027-01-29T17:00:00+00:00",
+   "value": 1000000,
+   "region": "North East",
+   "cpv": [
+    "45210000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/e04934cf-87f2-4c07-97f8-b0502c702b8e",
+   "first_seen": "2026-12-18T12:14:38.902197+00:00"
   },
   {
    "id": "CF-2d5d678b-76dd-49d4-a14c-f5f88231f56e",
