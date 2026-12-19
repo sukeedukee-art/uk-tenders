@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:14:38.902197+00:00",
+ "generated": "2026-12-19T11:41:03.440796+00:00",
  "tenders": [
   {
    "id": "FTS-109975-2026",
@@ -395,6 +395,25 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/112721-2026",
    "first_seen": "2026-11-27T16:22:31.624865+00:00"
+  },
+  {
+   "id": "CF-473ccf73-27d8-4c38-a461-9caf44ebffc3",
+   "source": "Contracts Finder",
+   "title": "M6 Lune Gorge - Lawtland Structural Investigation Works (SI)",
+   "buyer": "KIER TRANSPORTATION LIMITED",
+   "description": "Kier Transportation require a subcontractor to undertake the Structural investigation and concrete testing works are required at Lawtland House Viaduct.\r\n\r\nThe works involve the investigation of three reinforced concrete central reserve pier columns to inform the structural assessment, concrete repair design and proposed pier encapsulation.\r\n\r\nThe scope includes close visual examinations, delamination surveys, half-cell potential testing, cover meter surveys, resistivity testing, chloride and carbonation testing, cement content sampling, concrete breakouts, bearing shelf inspections and reinst",
+   "published": "2026-12-18T13:16:24Z",
+   "deadline": "2027-01-08T17:00:00+00:00",
+   "value": 30000,
+   "region": "",
+   "cpv": [
+    "44000000 45000000 71000000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/473ccf73-27d8-4c38-a461-9caf44ebffc3",
+   "first_seen": "2026-12-19T11:41:03.440796+00:00"
   },
   {
    "id": "CF-7ebf5cdd-07c6-48ac-8e1c-3a4b6c90d472",
@@ -1492,6 +1511,25 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/e04934cf-87f2-4c07-97f8-b0502c702b8e",
    "first_seen": "2026-12-18T12:14:38.902197+00:00"
+  },
+  {
+   "id": "CF-12407a11-640b-4e15-b46c-ad10892a1f21",
+   "source": "Contracts Finder",
+   "title": "HVAC replacement and refurbishment works",
+   "buyer": "MET OFFICE",
+   "description": "The Met Office intends to procure a suitably qualified and experienced Mechanical and Electrical (M&amp;E) contractor to undertake a major programme of heating, ventilation and air conditioning (HVAC) replacement and refurbishment works at its headquarters in Exeter, Devon.\r\nThe project comprises the replacement and modification of existing HVAC systems serving the majority of occupied areas across the main headquarters complex. The principal works include:\r\n\u2022\tInstallation of new air source heat pumps and associated infrastructure.\r\n\u2022\tInstallation of new floor-mounted fan coil units.\r\n\u2022\tModifi",
+   "published": "2026-12-18T17:12:51Z",
+   "deadline": "2027-01-31T23:59:59+00:00",
+   "value": 0,
+   "region": "South West",
+   "cpv": [
+    "45300000 45310000 45320000 45330000 45331000 45332000 45333000 45340000 45350000 45351000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/12407a11-640b-4e15-b46c-ad10892a1f21",
+   "first_seen": "2026-12-19T11:41:03.440796+00:00"
   },
   {
    "id": "CF-2d5d678b-76dd-49d4-a14c-f5f88231f56e",
