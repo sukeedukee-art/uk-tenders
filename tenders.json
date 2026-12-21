@@ -1,48 +1,6 @@
 {
- "generated": "2026-12-20T11:48:51.440180+00:00",
+ "generated": "2026-12-21T14:37:01.352155+00:00",
  "tenders": [
-  {
-   "id": "FTS-109975-2026",
-   "source": "Find a Tender",
-   "title": "Ionad Eilean nan \u00d2ige - Phase 3",
-   "buyer": "Comann Eachdraidh Eirisgeidh",
-   "description": "This document contains the Stage 1 Tender for the Community Hub project Ionad Eilean\nNa \u00d2ige.\n1.2 Tender design information is currently being prepared by the appointed design team and is\nexpected to be completed by early 2027. Comann Eachdraidh Eirisgeidh are looking to\nappoint a suitably qualified and experienced contractor on a first stage tender who will\nthen work with the team to finalise the price, scope of works and programme before being\nappointed to carry out the works.\n1.3 The first stage will comprise finalising design, programme, cost and contract conditions.\nThe appointed contract",
-   "published": "2026-11-19T16:56:54Z",
-   "deadline": "2026-12-21T12:00:00+00:00",
-   "value": 3000000,
-   "region": null,
-   "cpv": [
-    "45000000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/109975-2026",
-   "first_seen": "2026-11-20T15:05:04.744708+00:00"
-  },
-  {
-   "id": "FTS-104096-2026",
-   "source": "Find a Tender",
-   "title": "Treatment & Disposal of Residual Waste, Bulky Waste, Commercial & Demolition Waste & Street Cleansing Waste\u200b",
-   "buyer": "Scottish Borders Council",
-   "description": "Scottish Borders Council (the Council) is seeking Bidder responses to this Invitation to Tender (ITT) for the treatment of its Residual Waste\nThe treatment of Contract Waste, split into the following\u202fwaste streams:\nMunicipal Residual Waste\u202f\u2013 approximately 26,000 tonnes per annum\nBulky Residual Waste\u202f\u2013 approximately 7,400 tonnes per annum\nCommercial & Demolition Waste\u202f\u2013 approximately 1,700 tonnes per annum\nStreet Cleansing Waste\u202f\u2013 approximately\u202f2,800 tonnes per annum\nWaste Upholstered Domestic Seating (WUDS)\u202fcontaining\u202fPersistent Organic Pollutants (POPs)\u202f\u2013 approximately\u202f550\u202ftonnes per annum\nHa",
-   "published": "2026-11-03T11:01:10Z",
-   "deadline": "2026-12-21T12:00:00+00:00",
-   "value": 25000000,
-   "region": null,
-   "cpv": [
-    "90500000",
-    "90510000",
-    "90512000",
-    "90513000",
-    "90514000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/104096-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
-  },
   {
    "id": "FTS-116563-2026",
    "source": "Find a Tender",
@@ -1513,6 +1471,26 @@
    "first_seen": "2026-12-18T12:14:38.902197+00:00"
   },
   {
+   "id": "FTS-120922-2026",
+   "source": "Find a Tender",
+   "title": "Skatepark construction",
+   "buyer": "Downham Market Town Council",
+   "description": "DMTC is seeking to appoint a single Contractor to work with it to Design & Build a skatepark facility for the Local Community. The design is also requested to consider the aesthetics and usage of the area surrounding the skatepark. The requirement is for \nplanning permission to be obtained by the contractor. The information submitted within the Applicant's Offer shall be used by the Authority as the means to make a Contract award decision.\ntwo.1.5) Estimated total value",
+   "published": "2026-12-21T13:44:04Z",
+   "deadline": "2027-01-31T00:00:00+00:00",
+   "value": 300000.0,
+   "region": null,
+   "cpv": [
+    "45212140",
+    "92000000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/120922-2026",
+   "first_seen": "2026-12-21T14:37:01.352155+00:00"
+  },
+  {
    "id": "CF-12407a11-640b-4e15-b46c-ad10892a1f21",
    "source": "Contracts Finder",
    "title": "HVAC replacement and refurbishment works",
@@ -1620,6 +1598,25 @@
    "first_seen": "2026-12-02T01:41:29.563197+00:00"
   },
   {
+   "id": "CF-e18c90a0-d633-457b-87c8-ea9c905a85f4",
+   "source": "Contracts Finder",
+   "title": "M2728-02 - Decent Homes Programme  - Electrical Rewires",
+   "buyer": "Southend City Council",
+   "description": "Electrical Rewires to social housing managed by South Essex Homes on behalf of Southend City Council",
+   "published": "2026-12-21T11:56:46Z",
+   "deadline": "2027-02-05T12:00:00+00:00",
+   "value": 1050000,
+   "region": "North East,North West,Yorkshire and The Humber,East Midlands,West Midlands,East of England,London,South East,South West",
+   "cpv": [
+    "45310000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/e18c90a0-d633-457b-87c8-ea9c905a85f4",
+   "first_seen": "2026-12-21T14:37:01.352155+00:00"
+  },
+  {
    "id": "FTS-119594-2026",
    "source": "Find a Tender",
    "title": "New Town Quarter, Edinburgh \u2013 Mid-Market Rent Residential Development",
@@ -1638,6 +1635,32 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/119594-2026",
    "first_seen": "2026-12-17T12:38:49.700168+00:00"
+  },
+  {
+   "id": "FTS-120853-2026",
+   "source": "Find a Tender",
+   "title": "CE-54-26 - Remedial Damp Works Framework Agreement",
+   "buyer": "South Ayrshire Council",
+   "description": "South Ayrshire Council requires to establish a multi-supplier Framework Agreement for measured works, with Contractors who can demonstrate suitable experience and capacity who can deliver a high-quality service to carry out Remedial Works to Damp Houses within Council owned domestic and non-domestic (when required) properties throughout South Ayrshire.\nWorks will be undertaken within properties owned by South Ayrshire Council owned properties and will generally be carried out in occupied premises.  The scope of works includes, but will not be limited to, the removal and disposal of damp, or de",
+   "published": "2026-12-21T12:14:59Z",
+   "deadline": "2027-02-08T12:00:00+00:00",
+   "value": 8000000,
+   "region": null,
+   "cpv": [
+    "45211100",
+    "45211300",
+    "45262600",
+    "45262620",
+    "45262640",
+    "45262650",
+    "45321000",
+    "45324000"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.find-tender.service.gov.uk/Notice/120853-2026",
+   "first_seen": "2026-12-21T14:37:01.352155+00:00"
   },
   {
    "id": "FTS-118624-2026",
@@ -1719,25 +1742,6 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/114434-2026",
    "first_seen": "2026-12-04T14:31:26.338226+00:00"
-  },
-  {
-   "id": "FTS-099557-2026",
-   "source": "Find a Tender",
-   "title": "Commissioning Homes for Children Looked After & Care Leavers PDPS - Lot 4 Rd 7",
-   "buyer": "London Borough of Newham",
-   "description": "The London Borough of Newham has established a Pseudo-Dynamic Purchasing System (PDPS) for the supply of services in respect of children's externally commissioned care, accommodation and support services.\nThis notice is for the re-opening of Lot 4 Round 7.\nThe services include:\nLot 1: Provision of Semi-Independent Living Services - already established\nLot 2: Provision of Children's Homes regulated by Ofsted - already established\nLot 3: Provision of Supported Lodgings\nLot 4: Provision of Independent Fostering Agencies (IFA) regulated by Ofsted\nThese services will be available to looked after ch",
-   "published": "2026-10-21T14:35:10+01:00",
-   "deadline": "2027-02-26T12:00:00+00:00",
-   "value": null,
-   "region": null,
-   "cpv": [
-    "85300000"
-   ],
-   "categories": [
-    "Supported Accommodation"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/099557-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
   },
   {
    "id": "CF-1120d6df-0ebc-4ec1-b6ae-552ff080b1f2",
