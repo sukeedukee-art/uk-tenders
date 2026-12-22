@@ -1,25 +1,6 @@
 {
- "generated": "2026-12-21T14:37:01.352155+00:00",
+ "generated": "2026-12-22T13:42:48.312353+00:00",
  "tenders": [
-  {
-   "id": "FTS-116563-2026",
-   "source": "Find a Tender",
-   "title": "The object of the contract is to plant a new  woodland area of Battlehill Wood.",
-   "buyer": "Aberdeenshire Council",
-   "description": "The fencing will protect young trees as they establish, allowing a woodland to form  adding to the biodversity and recreation value of the area.",
-   "published": "2026-12-09T12:31:43Z",
-   "deadline": "2026-12-21T16:30:00+00:00",
-   "value": 60000,
-   "region": null,
-   "cpv": [
-    "45342000"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/116563-2026",
-   "first_seen": "2026-12-09T20:15:44.380843+00:00"
-  },
   {
    "id": "FTS-101395-2026",
    "source": "Find a Tender",
@@ -1577,6 +1558,25 @@
    ],
    "url": "https://www.find-tender.service.gov.uk/Notice/118469-2026",
    "first_seen": "2026-12-16T02:02:39.254160+00:00"
+  },
+  {
+   "id": "CF-7dce1bb4-61ed-4c7b-a6e5-d5f5593573a6",
+   "source": "Contracts Finder",
+   "title": "CA18870 - WHC - Hemel Hempstead - Plot A including landscaping works",
+   "buyer": "West Herts College",
+   "description": "West Herts College is redeveloping its Hemel Hempstead campus on Marlowes, Hertfordshire. Phase 1 was completed in May 2017, providing new teaching accommodation, breakout spaces and a refectory.  Plot A will deliver a new Engineering and Construction Centre to support the delivery and growth of the\r\nCollege&#039;s construction and engineering curriculum.  \r\n\r\nThe proposal comprises a new two-storey Engineering and Construction Centre with specialist practical teaching facilities, classrooms and associated support accommodation. The design information issued at the SSQ stage was based on the c",
+   "published": "2026-12-22T11:09:23Z",
+   "deadline": "2027-02-03T12:00:00+00:00",
+   "value": 14000000,
+   "region": "Any region",
+   "cpv": [
+    "45214310 45214300 45214320"
+   ],
+   "categories": [
+    "Construction"
+   ],
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/7dce1bb4-61ed-4c7b-a6e5-d5f5593573a6",
+   "first_seen": "2026-12-22T13:42:48.312353+00:00"
   },
   {
    "id": "CF-ce8d4f14-9cfa-4d2c-87c7-31d08148037d",
