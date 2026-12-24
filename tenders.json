@@ -1,44 +1,6 @@
 {
- "generated": "2026-12-23T13:21:33.682225+00:00",
+ "generated": "2026-12-24T13:30:00.769089+00:00",
  "tenders": [
-  {
-   "id": "CF-1e88c012-cb34-4bad-8f1c-bb3b49c4d10b",
-   "source": "Contracts Finder",
-   "title": "Survey Data Processing",
-   "buyer": "Ferrovial BAM Rail Systems",
-   "description": "FBRS JV is seeking a survey data processing software solution to support the establishment and management of Survey Control Networks (SCN), processing of survey data, and production of Topographic and Engineering Survey Baseline (TESB) and as-built deliverables.\r\n      \r\n      The software should support the import, management, analysis, and processing of HS2-provided drawings and survey datasets, enabling the efficient production of survey outputs throughout the design and construction phases.\r\n      \r\n      Suppliers should be able to demonstrate relevant experience in the provision, impleme",
-   "published": "2026-12-09T15:40:02Z",
-   "deadline": "2026-12-23T17:00:00+00:00",
-   "value": 25000,
-   "region": "Any region",
-   "cpv": [
-    "71355000 71315300 71351720 71250000 79311000 79311100"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/1e88c012-cb34-4bad-8f1c-bb3b49c4d10b",
-   "first_seen": "2026-12-09T20:15:44.380843+00:00"
-  },
-  {
-   "id": "CF-45e5726d-59b5-4420-b26e-a403d8af3942",
-   "source": "Contracts Finder",
-   "title": "SUPPLY CHAIN NOTICE - WC1857736 - MSY500 - Watsons Mole Refurbishment and Extension of Slipway, Dhekelia, CYPRUS",
-   "buyer": "Ministry of Defence",
-   "description": "WC1857736 - MSY500 - Watsons Mole Refurbishment and Extension of Slipway\r\n\r\n-\tBreak out defective concrete slipway to prepare the sub-base to key in new concrete blocks.\r\n-\tAt the end of new slipway construct new concrete beam.\r\n-\tProvide sand/cement bags at the toe of ramp beam to provide protection from scouring.\r\n-\tNew slip way to be approximately 16m x 17m and is to comprise of interlocking concrete blocks.\r\n-\tRemove steel structure from the slip way.\r\n-\tNew slipway to be extended using concrete blocks and beam.\r\n-\t1No dolphin to be removed.\r\n-\tProvide rock infill/out fill to area where th",
-   "published": "2026-12-14T11:58:18Z",
-   "deadline": "2026-12-23T23:59:00+00:00",
-   "value": 600000,
-   "region": "West Midlands",
-   "cpv": [
-    "45244100"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/45e5726d-59b5-4420-b26e-a403d8af3942",
-   "first_seen": "2026-12-15T00:59:56.600227+00:00"
-  },
   {
    "id": "CF-ae5b9b25-7053-418b-9c38-e5290c1e9922",
    "source": "Contracts Finder",
