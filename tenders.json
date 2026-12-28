@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T12:51:50.713872+00:00",
+ "generated": "2026-12-28T15:54:45.022477+00:00",
  "tenders": [
   {
    "id": "CF-ae5b9b25-7053-418b-9c38-e5290c1e9922",
@@ -1742,25 +1742,6 @@
    ],
    "url": "https://www.contractsfinder.service.gov.uk/Notice/a6d988c2-9b33-4e19-9c37-ccb051acd417",
    "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "FTS-101977-2026",
-   "source": "Find a Tender",
-   "title": "Commissioning Homes for Children Looked After & Care Leavers PDPS - Lot 2 Rd 10",
-   "buyer": "London Borough of Newham",
-   "description": "The London Borough of Newham has established a Pseudo-Dynamic Purchasing System (PDPS) for the supply of services in respect of children's externally commissioned care, accommodation and support services.\nThis notice is for the re-opening of Lot 2 Round 10.\nThe services include:\nLot 1: Provision of Semi-Independent Living Services - already established\nLot 2: Provision of Children's Homes regulated by Ofsted - already established\nLot 3: Provision of Supported Lodgings\nLot 4: Provision of Independent Fostering Agencies (IFA) regulated by Ofsted\nThese services will be available to looked after c",
-   "published": "2026-10-28T11:29:10Z",
-   "deadline": "2027-03-29T12:00:00+01:00",
-   "value": null,
-   "region": null,
-   "cpv": [
-    "85300000"
-   ],
-   "categories": [
-    "Supported Accommodation"
-   ],
-   "url": "https://www.find-tender.service.gov.uk/Notice/101977-2026",
-   "first_seen": "2026-11-19T15:27:46.624341+00:00"
   },
   {
    "id": "CF-ec5aaea1-4d7c-4b6f-8253-73489d6f2de2",
