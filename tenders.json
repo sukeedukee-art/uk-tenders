@@ -1,44 +1,6 @@
 {
- "generated": "2026-12-30T13:52:09.293367+00:00",
+ "generated": "2026-12-31T14:04:44.534586+00:00",
  "tenders": [
-  {
-   "id": "CF-ae5b9b25-7053-418b-9c38-e5290c1e9922",
-   "source": "Contracts Finder",
-   "title": "Street Light Repair Project",
-   "buyer": "Billing Parish Council",
-   "description": "Billing Parish Council invites tenders for repair, refurbishment and replacement works to its street lighting network comprising 91 lighting assets, including standard steel columns, Victorian heritage columns, post-top lanterns and bracket-mounted lanterns.\r\n\r\nThe works comprise repairs, refurbishment and replacement items identified within the Council&#039;s electrical and structural assessment. This may include column replacement, lantern replacement, photocell replacement, rewiring, cable repairs, bracket repairs, access doors, column straightening, concrete collars, earth safety labels an",
-   "published": "2026-10-07T13:36:41+01:00",
-   "deadline": "2026-12-31T12:00:00+00:00",
-   "value": 1,
-   "region": "",
-   "cpv": [
-    "34928500"
-   ],
-   "categories": [
-    "Construction"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/ae5b9b25-7053-418b-9c38-e5290c1e9922",
-   "first_seen": "2026-11-17T15:41:41.964401+00:00"
-  },
-  {
-   "id": "CF-02fa41e6-2df5-44d4-a12d-9204e822ea83",
-   "source": "Contracts Finder",
-   "title": "Transitional Surge Beds Services",
-   "buyer": "Lincolnshire Community Health Services NHS Trust",
-   "description": "Lincolnshire Community Health Services NHS Trust (LCHS) is seeking suitably qualified providers to deliver Transitional Surge Bed Services to support timely hospital discharge, improve patient flow and provide short-term care for patients who no longer require acute hospital treatment.\r\n\r\nThe service will provide appropriate bed-based care and support to facilitate recovery, promote independence and enable safe onward discharge arrangements.\r\n\r\nProviders will be required to meet applicable regulatory, clinical, operational and contractual requirements, as detailed in the service specification.",
-   "published": "2026-12-03T11:19:28Z",
-   "deadline": "2026-12-31T12:00:00+00:00",
-   "value": 0,
-   "region": "East Midlands",
-   "cpv": [
-    "85100000"
-   ],
-   "categories": [
-    "Supported Living"
-   ],
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/02fa41e6-2df5-44d4-a12d-9204e822ea83",
-   "first_seen": "2026-12-04T14:31:26.338226+00:00"
-  },
   {
    "id": "FTS-117361-2026",
    "source": "Find a Tender",
